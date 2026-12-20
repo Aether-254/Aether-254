@@ -1,0 +1,85 @@
+{
+  "schema": "https://gitreceipt.dev/envelope/v0.1",
+  "recordId": "PR_kwDOVQ-SJs8AAAABKjX28Q",
+  "revision": 1,
+  "canonicalization": "rfc8785",
+  "statement": {
+    "_type": "https://in-toto.io/Statement/v1",
+    "subject": [
+      {
+        "name": "github:pr:PR_kwDOVQ-SJs8AAAABKjX28Q",
+        "digest": {
+          "gitCommit": "92ebaf763effdc22a13f917285f578c7f83e3869"
+        }
+      }
+    ],
+    "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+    "predicate": {
+      "capturedAt": "2026-12-20T11:00:46.684Z",
+      "captureMode": "backfill",
+      "collector": {
+        "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+        "workflowSha": "e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+        "apiOrigin": "https://api.github.com"
+      },
+      "contributor": {
+        "platform": "github",
+        "userId": 67494671,
+        "loginAtCapture": "Aether-254",
+        "accountType": "User"
+      },
+      "repository": {
+        "repoId": 1427083814,
+        "nodeId": "R_kgDOVQ-SJg",
+        "fullNameAtCapture": "AetherLauncher-org/Aether-Launcher",
+        "ownerId": 345405596,
+        "ownerType": "Organization",
+        "isExternal": true,
+        "isFork": false,
+        "createdAt": "2026-10-20T13:44:17Z",
+        "starsAtCapture": 4,
+        "primaryLanguage": "Rust",
+        "licenseSpdx": "Apache-2.0"
+      },
+      "pullRequest": {
+        "nodeId": "PR_kwDOVQ-SJs8AAAABKjX28Q",
+        "number": 26,
+        "title": "feat: integrate backend foundations and launch pipeline (linear history)",
+        "state": "MERGED",
+        "createdAt": "2026-10-25T08:33:52Z",
+        "mergedAt": "2026-10-25T08:50:05Z",
+        "closedAt": "2026-10-25T08:50:05Z",
+        "baseRefName": "main",
+        "headCommitSha": "5f349c4d0ad32f2dcc7754182b333017aef02600",
+        "mergeCommitSha": "92ebaf763effdc22a13f917285f578c7f83e3869",
+        "gitObjects": {
+          "mergeCommitTreeSha": "bfc55e5d52b21d444dd88ba79d12aae3a83128da",
+          "mergeCommitParentShas": [
+            "a73c79b350b40bf173eae259aef0e579df9945f8"
+          ]
+        },
+        "mergedBy": {
+          "userId": 67494671,
+          "loginAtCapture": "Aether-254"
+        },
+        "authorAssociation": "COLLABORATOR",
+        "additions": 37585,
+        "deletions": 65,
+        "changedFiles": 165,
+        "diffStatus": "too_large",
+        "diffSizeBytes": null
+      },
+      "privateArchive": null
+    }
+  },
+  "bundle": null,
+  "extraSignatures": [],
+  "temporalAnchors": [],
+  "latestObservation": {
+    "checkedAt": "2026-12-20T11:00:46.684Z",
+    "upstreamStatus": "alive",
+    "upstreamDetail": "ok",
+    "goneDetectedAt": null,
+    "lastKnownRepoFullName": "AetherLauncher-org/Aether-Launcher"
+  }
+}

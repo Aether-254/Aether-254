@@ -1,0 +1,7 @@
+{
+  "schema": "https://gitreceipt.dev/origin-receipt/v0.2",
+  "recordId": "PR_kwDOWYiIws8AAAABYC-rTw",
+  "commitSha": "92e3a6b1aab35e031ad9f61b774bc8db1c547b57",
+  "payload": "tree 5ff521fefc06c476776503fe94fd4eed703d4a08\nparent e7211e2b4c6fc29428854eaa93d7507063359b9f\nparent 42cb3a7c044941184fc89b02ec54a47fa9e3be2e\nauthor Aether_254 <67494671+Aether-254@users.noreply.github.com> 1797603580 +0000\ncommitter GitHub <noreply@github.com> 1797603580 +0000\n\nMerge pull request #2 from Aetherfield/feat-2\n\nAdd feature 2\n",
+  "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrJUD8CRC1aQ7uu5UhlAAA6w0QAAXb8aQa5FOlVC7cS+H8G9BV\n0lEk6VQ/KByH5ed0vO0nwk29dZxncMLYKRI4OxEG9noZZSLhXLqTGoIrSGipKOYV\nEca8cP8jsD4YhT5yOaLKrvuLNXZBtBAJcFjVLDHJYOveCiJUg6Qb77w0X5B0UE0o\npfP1qBt9DAHqS9k4kq44PKUt3YJRUkOOth06UB6591oPrg9egyMWkkWVlar7fDtK\nQ8ridD3qP5AVvr747wsaSr8TTQePBJ6ZwLCSXAjoMm8TG0coE1OFKUFxtvpLFcku\nEt2Ezz6ltUIGH1kslCWFFtAWJdl4WfXKNxWnuyvlUlJUGzuVxUq2zp4SW2TdHkN4\nhajnuhgc/eRzihKL/eEEmVR0qbpvXhgbr9wDui2iIbwN2ukKTFgG6OC8TP91R5aF\nd2/T5pHUXu9x5Sw8IaRQH9OKO8it2LV5IJ1Tjf1eHUUye4d2Sp/ClAF3Wed5pao8\nfZubB0VdYfzrDuLjwpq0KnCNy41S506Skf3e5mGXfz+K5tdM45Rd/LLKHyWQP5fD\n1m2pxZATb4OYExX8qd5TYVVfp2U0MTIgLkq1YedPdOG3qYP4CNvazlKfZ/4n9ShP\nUvjmbZzn7H91C1iCcQr2fDwsge7mxCQmW0JVojdv3/hj4I9lKhn9yMbEJVE+q/Zq\nB9GuKCqlcbnLw4DIcFfa\n=FA0Z\n-----END PGP SIGNATURE-----\n"
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "https://gitreceipt.dev/origin-receipt/v0.2",
+  "recordId": "PR_kwDOVTnYf88AAAABPVaftg",
+  "commitSha": "642f153791b0dede51796317ba8705aa8571e0af",
+  "payload": "tree 9f73180d73505786e34401a8a5a6156a76ac0095\nparent 799448a4f4509d611d651a7da33678b50a42412a\nparent baba1de6127772c9c047bd23aa9e2b0f94025a27\nauthor Lafish <34953046+LeUKi@users.noreply.github.com> 1794757438 +0800\ncommitter GitHub <noreply@github.com> 1794757438 +0800\n\nMerge pull request #4 from Aether-254/dark-mode\n\n深色：跟随系统，账号卡片里可以选",
+  "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq+dM+CRC1aQ7uu5UhlAAA3WsQAJ8/AB6Psab47t5pFO1KKe22\nJWGfzKENYgUCnmXa4ni81VhC7qdS1yFbzoH+ROiHksq6S2hJZ3FpwJuLBK1EWENx\nwqIymWn3BK1FoTIkjhlxgIj+sonPklsdx6hdYqeXLoQjbJrqscTfBEcL3azr4pJp\nrqdXYNijR6guttyxGJwCIoW0kyv7TYxzefurbpjjzhybRspDXk8mcs0dRx4/fc2R\nVaiGoEPwGCqR/44qftC4BZmYHQbqqY5yY79BD18OZbhhmwK6DJmg2QT/WVxht+zj\nwmPMWL9mcujB4ZcQ6TCS4J0HTvB+tpPTYPPWA/n6yaSxTVu0g4QMSzIA/1DnwhDk\nM2lnFACm29I0Oed8oftIzylaEKZevUwCf41w+lQt6v7JlG68PkNNBQrHcAw/GC7f\ndOWdpUrHmd3I/8i3/YX9MqmZTyds1AeuyIha0O7iGW5lkZzJYQxfkr95oKJnVeA9\nG4W8oTQ86kPByCB+98dlhMS9VS+gXDvCsYqXX12ChJeamXSwHdHOXPxfVuvwC4RE\n4WCgjdzfU5jyAcMhXKgXLvJHIauxFnLs/URHWfrYkVArlDaWigOeQ/wLI4WPsaWC\n4szxQ4HL3kIp06wCJeJFswwQkEqztaOEQSpK8yBizgS29ABNgcegmlWmfmZswDrd\n38+oUemAQx4XaAKVbs51\n=tGun\n-----END PGP SIGNATURE-----\n"
+}

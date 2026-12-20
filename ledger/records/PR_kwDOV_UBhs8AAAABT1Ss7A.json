@@ -1,0 +1,85 @@
+{
+  "schema": "https://gitreceipt.dev/envelope/v0.1",
+  "recordId": "PR_kwDOV_UBhs8AAAABT1Ss7A",
+  "revision": 1,
+  "canonicalization": "rfc8785",
+  "statement": {
+    "_type": "https://in-toto.io/Statement/v1",
+    "subject": [
+      {
+        "name": "github:pr:PR_kwDOV_UBhs8AAAABT1Ss7A",
+        "digest": {
+          "gitCommit": "8b2a95aeb2c029def347b2ed5e6f426476f62a76"
+        }
+      }
+    ],
+    "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+    "predicate": {
+      "capturedAt": "2026-12-20T11:00:46.684Z",
+      "captureMode": "backfill",
+      "collector": {
+        "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+        "workflowSha": "e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+        "apiOrigin": "https://api.github.com"
+      },
+      "contributor": {
+        "platform": "github",
+        "userId": 67494671,
+        "loginAtCapture": "Aether-254",
+        "accountType": "User"
+      },
+      "repository": {
+        "repoId": 1475674502,
+        "nodeId": "R_kgDOV_UBhg",
+        "fullNameAtCapture": "Aetherfield/gmdj",
+        "ownerId": 354842450,
+        "ownerType": "Organization",
+        "isExternal": true,
+        "isFork": false,
+        "createdAt": "2026-11-28T14:40:53Z",
+        "starsAtCapture": 0,
+        "primaryLanguage": "TypeScript",
+        "licenseSpdx": null
+      },
+      "pullRequest": {
+        "nodeId": "PR_kwDOV_UBhs8AAAABT1Ss7A",
+        "number": 8,
+        "title": "feat: 下单可选 1~2 位打手、内部 10%/5% AFF(含证明)/50-50 分账与 VS Code 风格代码补全编辑器",
+        "state": "MERGED",
+        "createdAt": "2026-12-03T11:52:35Z",
+        "mergedAt": "2026-12-03T11:53:41Z",
+        "closedAt": "2026-12-03T11:53:41Z",
+        "baseRefName": "main",
+        "headCommitSha": "08a5f6853bee45ed0b801894c8441641133b7896",
+        "mergeCommitSha": "8b2a95aeb2c029def347b2ed5e6f426476f62a76",
+        "gitObjects": {
+          "mergeCommitTreeSha": "81f97f883415056b0a1237cf2440bfb8b92afbb5",
+          "mergeCommitParentShas": [
+            "a09fa41764d8250c401b228c751823e1acdc7328"
+          ]
+        },
+        "mergedBy": {
+          "userId": 67494671,
+          "loginAtCapture": "Aether-254"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "additions": 1165,
+        "deletions": 85,
+        "changedFiles": 49,
+        "diffStatus": "too_large",
+        "diffSizeBytes": null
+      },
+      "privateArchive": null
+    }
+  },
+  "bundle": null,
+  "extraSignatures": [],
+  "temporalAnchors": [],
+  "latestObservation": {
+    "checkedAt": "2026-12-20T11:00:46.684Z",
+    "upstreamStatus": "alive",
+    "upstreamDetail": "ok",
+    "goneDetectedAt": null,
+    "lastKnownRepoFullName": "Aetherfield/gmdj"
+  }
+}

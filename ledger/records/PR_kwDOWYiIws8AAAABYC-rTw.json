@@ -1,0 +1,88 @@
+{
+  "schema": "https://gitreceipt.dev/envelope/v0.1",
+  "recordId": "PR_kwDOWYiIws8AAAABYC-rTw",
+  "revision": 1,
+  "canonicalization": "rfc8785",
+  "statement": {
+    "_type": "https://in-toto.io/Statement/v1",
+    "subject": [
+      {
+        "name": "github:pr:PR_kwDOWYiIws8AAAABYC-rTw",
+        "digest": {
+          "sha256": "1cb7f50418e9f2f39fadd18c4d934cb6aa24c19424c76a3ca3729c9086120f3f",
+          "sha384": "1cd1aa090268d4bfe2e7e992e32cb8eed8d9a2b41b2e410c62844d8e9a7bd033dad4eabe2c6577746c13d2966282ffbb",
+          "sha3_256": "ba33002c7ce009ca8e641c8364d165e954204d57879803a2a6238e88d189dcca"
+        }
+      }
+    ],
+    "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+    "predicate": {
+      "capturedAt": "2026-12-20T11:00:46.684Z",
+      "captureMode": "backfill",
+      "collector": {
+        "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+        "workflowSha": "e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+        "apiOrigin": "https://api.github.com"
+      },
+      "contributor": {
+        "platform": "github",
+        "userId": 67494671,
+        "loginAtCapture": "Aether-254",
+        "accountType": "User"
+      },
+      "repository": {
+        "repoId": 1502120130,
+        "nodeId": "R_kgDOWYiIwg",
+        "fullNameAtCapture": "Aetherfield/merge-queue-lab",
+        "ownerId": 354842450,
+        "ownerType": "Organization",
+        "isExternal": true,
+        "isFork": false,
+        "createdAt": "2026-12-18T14:12:17Z",
+        "starsAtCapture": 0,
+        "primaryLanguage": null,
+        "licenseSpdx": null
+      },
+      "pullRequest": {
+        "nodeId": "PR_kwDOWYiIws8AAAABYC-rTw",
+        "number": 2,
+        "title": "Add feature 2",
+        "state": "MERGED",
+        "createdAt": "2026-12-18T14:15:53Z",
+        "mergedAt": "2026-12-18T14:23:23Z",
+        "closedAt": "2026-12-18T14:23:23Z",
+        "baseRefName": "main",
+        "headCommitSha": "42cb3a7c044941184fc89b02ec54a47fa9e3be2e",
+        "mergeCommitSha": "92e3a6b1aab35e031ad9f61b774bc8db1c547b57",
+        "gitObjects": {
+          "mergeCommitTreeSha": "5ff521fefc06c476776503fe94fd4eed703d4a08",
+          "mergeCommitParentShas": [
+            "e7211e2b4c6fc29428854eaa93d7507063359b9f",
+            "42cb3a7c044941184fc89b02ec54a47fa9e3be2e"
+          ]
+        },
+        "mergedBy": {
+          "userId": 67494671,
+          "loginAtCapture": "Aether-254"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "additions": 1,
+        "deletions": 0,
+        "changedFiles": 1,
+        "diffStatus": "hashed",
+        "diffSizeBytes": 150
+      },
+      "privateArchive": null
+    }
+  },
+  "bundle": null,
+  "extraSignatures": [],
+  "temporalAnchors": [],
+  "latestObservation": {
+    "checkedAt": "2026-12-20T11:00:46.684Z",
+    "upstreamStatus": "alive",
+    "upstreamDetail": "ok",
+    "goneDetectedAt": null,
+    "lastKnownRepoFullName": "Aetherfield/merge-queue-lab"
+  }
+}

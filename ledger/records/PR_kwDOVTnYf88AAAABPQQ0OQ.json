@@ -1,0 +1,88 @@
+{
+  "schema": "https://gitreceipt.dev/envelope/v0.1",
+  "recordId": "PR_kwDOVTnYf88AAAABPQQ0OQ",
+  "revision": 1,
+  "canonicalization": "rfc8785",
+  "statement": {
+    "_type": "https://in-toto.io/Statement/v1",
+    "subject": [
+      {
+        "name": "github:pr:PR_kwDOVTnYf88AAAABPQQ0OQ",
+        "digest": {
+          "sha256": "872aadd1fcb4a8dad810d5d892d7993ba9459375040f9e2ef1beb0811908348e",
+          "sha384": "96be1df7e9fc29632128ca2a56a0624fb3605c477477cab2fa024daf73b0231cfe36c3b6dc916572014ac2e1f1350e76",
+          "sha3_256": "e99eaf5f64b97024b662ddcae49a27558207f2aa56ef0f63b2e308c25ec6476d"
+        }
+      }
+    ],
+    "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+    "predicate": {
+      "capturedAt": "2026-12-20T11:00:46.684Z",
+      "captureMode": "backfill",
+      "collector": {
+        "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+        "workflowSha": "e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+        "apiOrigin": "https://api.github.com"
+      },
+      "contributor": {
+        "platform": "github",
+        "userId": 67494671,
+        "loginAtCapture": "Aether-254",
+        "accountType": "User"
+      },
+      "repository": {
+        "repoId": 1429854335,
+        "nodeId": "R_kgDOVTnYfw",
+        "fullNameAtCapture": "LeUKi/hb",
+        "ownerId": 34953046,
+        "ownerType": "User",
+        "isExternal": true,
+        "isFork": false,
+        "createdAt": "2026-10-22T14:24:55Z",
+        "starsAtCapture": 3,
+        "primaryLanguage": "TypeScript",
+        "licenseSpdx": "AGPL-3.0"
+      },
+      "pullRequest": {
+        "nodeId": "PR_kwDOVTnYf88AAAABPQQ0OQ",
+        "number": 2,
+        "title": "CI：拆成并行的几个 job（约 25 分钟 → 5 分钟）",
+        "state": "MERGED",
+        "createdAt": "2026-11-15T02:23:39Z",
+        "mergedAt": "2026-11-15T05:11:16Z",
+        "closedAt": "2026-11-15T05:11:17Z",
+        "baseRefName": "main",
+        "headCommitSha": "7a45452f2aabcb441ab5dc866572437002bf9d06",
+        "mergeCommitSha": "00f6a6768f2b592ec6bf53ce1f44a0af3a9cb533",
+        "gitObjects": {
+          "mergeCommitTreeSha": "f25be6e2d08ab54a1481780572e15890df520ce9",
+          "mergeCommitParentShas": [
+            "e025cfed85ba8790c78ce163cee206d9fbb2f060",
+            "7a45452f2aabcb441ab5dc866572437002bf9d06"
+          ]
+        },
+        "mergedBy": {
+          "userId": 34953046,
+          "loginAtCapture": "LeUKi"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "additions": 80,
+        "deletions": 12,
+        "changedFiles": 2,
+        "diffStatus": "hashed",
+        "diffSizeBytes": 3249
+      },
+      "privateArchive": null
+    }
+  },
+  "bundle": null,
+  "extraSignatures": [],
+  "temporalAnchors": [],
+  "latestObservation": {
+    "checkedAt": "2026-12-20T11:00:46.684Z",
+    "upstreamStatus": "alive",
+    "upstreamDetail": "ok",
+    "goneDetectedAt": null,
+    "lastKnownRepoFullName": "LeUKi/hb"
+  }
+}

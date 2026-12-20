@@ -1,0 +1,85 @@
+{
+  "schema": "https://gitreceipt.dev/envelope/v0.1",
+  "recordId": "PR_kwDOV_UBhs8AAAABT1BZJw",
+  "revision": 1,
+  "canonicalization": "rfc8785",
+  "statement": {
+    "_type": "https://in-toto.io/Statement/v1",
+    "subject": [
+      {
+        "name": "github:pr:PR_kwDOV_UBhs8AAAABT1BZJw",
+        "digest": {
+          "gitCommit": "a09fa41764d8250c401b228c751823e1acdc7328"
+        }
+      }
+    ],
+    "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+    "predicate": {
+      "capturedAt": "2026-12-20T11:00:46.684Z",
+      "captureMode": "backfill",
+      "collector": {
+        "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+        "workflowSha": "e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+        "apiOrigin": "https://api.github.com"
+      },
+      "contributor": {
+        "platform": "github",
+        "userId": 67494671,
+        "loginAtCapture": "Aether-254",
+        "accountType": "User"
+      },
+      "repository": {
+        "repoId": 1475674502,
+        "nodeId": "R_kgDOV_UBhg",
+        "fullNameAtCapture": "Aetherfield/gmdj",
+        "ownerId": 354842450,
+        "ownerType": "Organization",
+        "isExternal": true,
+        "isFork": false,
+        "createdAt": "2026-11-28T14:40:53Z",
+        "starsAtCapture": 0,
+        "primaryLanguage": "TypeScript",
+        "licenseSpdx": null
+      },
+      "pullRequest": {
+        "nodeId": "PR_kwDOV_UBhs8AAAABT1BZJw",
+        "number": 7,
+        "title": "feat: 动态单子改为 once / changed 双段代码框 + 服务端零 eval 沙箱解释器",
+        "state": "MERGED",
+        "createdAt": "2026-12-03T11:33:59Z",
+        "mergedAt": "2026-12-03T11:34:48Z",
+        "closedAt": "2026-12-03T11:34:48Z",
+        "baseRefName": "main",
+        "headCommitSha": "521b992a1261f124871f89a9cd5b1a94689dcfc4",
+        "mergeCommitSha": "a09fa41764d8250c401b228c751823e1acdc7328",
+        "gitObjects": {
+          "mergeCommitTreeSha": "5c506494531bab7a4d1e875411f0c5dc9b4ff5a2",
+          "mergeCommitParentShas": [
+            "91afc4d72410ae18a8161cc96f461add76d3edd7"
+          ]
+        },
+        "mergedBy": {
+          "userId": 67494671,
+          "loginAtCapture": "Aether-254"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "additions": 1426,
+        "deletions": 1761,
+        "changedFiles": 43,
+        "diffStatus": "too_large",
+        "diffSizeBytes": null
+      },
+      "privateArchive": null
+    }
+  },
+  "bundle": null,
+  "extraSignatures": [],
+  "temporalAnchors": [],
+  "latestObservation": {
+    "checkedAt": "2026-12-20T11:00:46.684Z",
+    "upstreamStatus": "alive",
+    "upstreamDetail": "ok",
+    "goneDetectedAt": null,
+    "lastKnownRepoFullName": "Aetherfield/gmdj"
+  }
+}

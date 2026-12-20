@@ -1,0 +1,87 @@
+{
+  "schema": "https://gitreceipt.dev/envelope/v0.1",
+  "recordId": "PR_kwDOVQ-SJs8AAAABJwptXQ",
+  "revision": 1,
+  "canonicalization": "rfc8785",
+  "statement": {
+    "_type": "https://in-toto.io/Statement/v1",
+    "subject": [
+      {
+        "name": "github:pr:PR_kwDOVQ-SJs8AAAABJwptXQ",
+        "digest": {
+          "sha256": "72c42d9b671f2402a888ef9b83a0f46d82fa73d962c91ad4e36a3e795e4a28e3",
+          "sha384": "2f6c1788dcf03ad555216d63ba335481d44b697dc2b34486fab0f784713202bc006effd4100cad32bc4e4e4d04ceaa1a",
+          "sha3_256": "6191728f9445499074cda24b5fd0b49bb9ed7ab12ac12328ef11bd2a04b041e7"
+        }
+      }
+    ],
+    "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+    "predicate": {
+      "capturedAt": "2026-12-20T11:00:46.684Z",
+      "captureMode": "backfill",
+      "collector": {
+        "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+        "workflowSha": "e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+        "apiOrigin": "https://api.github.com"
+      },
+      "contributor": {
+        "platform": "github",
+        "userId": 67494671,
+        "loginAtCapture": "Aether-254",
+        "accountType": "User"
+      },
+      "repository": {
+        "repoId": 1427083814,
+        "nodeId": "R_kgDOVQ-SJg",
+        "fullNameAtCapture": "AetherLauncher-org/Aether-Launcher",
+        "ownerId": 345405596,
+        "ownerType": "Organization",
+        "isExternal": true,
+        "isFork": false,
+        "createdAt": "2026-10-20T13:44:17Z",
+        "starsAtCapture": 4,
+        "primaryLanguage": "Rust",
+        "licenseSpdx": "Apache-2.0"
+      },
+      "pullRequest": {
+        "nodeId": "PR_kwDOVQ-SJs8AAAABJwptXQ",
+        "number": 10,
+        "title": "fix(docs): update badge owner after org transfer",
+        "state": "MERGED",
+        "createdAt": "2026-10-21T10:15:51Z",
+        "mergedAt": "2026-10-21T12:15:40Z",
+        "closedAt": "2026-10-21T12:15:40Z",
+        "baseRefName": "main",
+        "headCommitSha": "b5372cc90d43f723f77b1c0bd4746eb8212703a3",
+        "mergeCommitSha": "905f0186b3cc4768c105c299fb8255b61a214dd7",
+        "gitObjects": {
+          "mergeCommitTreeSha": "39260ce910975b39cd88df2d0e395d69feb1066d",
+          "mergeCommitParentShas": [
+            "e291d562b6f7fae7b9f2b7ab19af0141cdd04ed6"
+          ]
+        },
+        "mergedBy": {
+          "userId": 67494671,
+          "loginAtCapture": "Aether-254"
+        },
+        "authorAssociation": "COLLABORATOR",
+        "additions": 2,
+        "deletions": 2,
+        "changedFiles": 1,
+        "diffStatus": "hashed",
+        "diffSizeBytes": 1095
+      },
+      "privateArchive": null
+    }
+  },
+  "bundle": null,
+  "extraSignatures": [],
+  "temporalAnchors": [],
+  "latestObservation": {
+    "checkedAt": "2026-12-20T11:00:46.684Z",
+    "upstreamStatus": "alive",
+    "upstreamDetail": "ok",
+    "goneDetectedAt": null,
+    "lastKnownRepoFullName": "AetherLauncher-org/Aether-Launcher"
+  }
+}

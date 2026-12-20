@@ -1,0 +1,88 @@
+{
+  "schema": "https://gitreceipt.dev/envelope/v0.1",
+  "recordId": "PR_kwDOGs3MB84xUyZD",
+  "revision": 1,
+  "canonicalization": "rfc8785",
+  "statement": {
+    "_type": "https://in-toto.io/Statement/v1",
+    "subject": [
+      {
+        "name": "github:pr:PR_kwDOGs3MB84xUyZD",
+        "digest": {
+          "sha256": "864f74f23dfd15932e64b6563171ec5d84ac43f0ee5d5d1062767afbb5096fd5",
+          "sha384": "fb41f07d69c806e60585cc9eaed4d497c767e3cf83f98f5f39c5bd7c20473052c883516fbad3b1843210f5d6f31cdf8a",
+          "sha3_256": "ad7c09164103b7bc715a6da9ac44025f2528cb2b5855ca520fc17a479416f794"
+        }
+      }
+    ],
+    "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+    "predicate": {
+      "capturedAt": "2026-12-20T11:00:46.684Z",
+      "captureMode": "backfill",
+      "collector": {
+        "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+        "workflowSha": "e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+        "apiOrigin": "https://api.github.com"
+      },
+      "contributor": {
+        "platform": "github",
+        "userId": 67494671,
+        "loginAtCapture": "Aether-254",
+        "accountType": "User"
+      },
+      "repository": {
+        "repoId": 449694727,
+        "nodeId": "R_kgDOGs3MBw",
+        "fullNameAtCapture": "UsernameKLNU/PaintExcel",
+        "ownerId": 101550757,
+        "ownerType": "User",
+        "isExternal": true,
+        "isFork": false,
+        "createdAt": "2022-01-19T13:05:12Z",
+        "starsAtCapture": 1,
+        "primaryLanguage": null,
+        "licenseSpdx": "Unlicense"
+      },
+      "pullRequest": {
+        "nodeId": "PR_kwDOGs3MB84xUyZD",
+        "number": 4,
+        "title": "Update issue templates",
+        "state": "MERGED",
+        "createdAt": "2022-01-20T13:28:34Z",
+        "mergedAt": "2022-01-20T13:28:48Z",
+        "closedAt": "2022-01-20T13:28:48Z",
+        "baseRefName": "main",
+        "headCommitSha": "163ea6efab5a30448de9144c4e15eb8851d7ad76",
+        "mergeCommitSha": "afa521671b7316240306676d38a428e8209f5d44",
+        "gitObjects": {
+          "mergeCommitTreeSha": "04b32398ba78362a4ea5992f64fd357191895ad8",
+          "mergeCommitParentShas": [
+            "d6e9cdd1290a35e1586305159863904898ce6e1a",
+            "163ea6efab5a30448de9144c4e15eb8851d7ad76"
+          ]
+        },
+        "mergedBy": {
+          "userId": 67494671,
+          "loginAtCapture": "Aether-254"
+        },
+        "authorAssociation": "COLLABORATOR",
+        "additions": 10,
+        "deletions": 0,
+        "changedFiles": 1,
+        "diffStatus": "hashed",
+        "diffSizeBytes": 303
+      },
+      "privateArchive": null
+    }
+  },
+  "bundle": null,
+  "extraSignatures": [],
+  "temporalAnchors": [],
+  "latestObservation": {
+    "checkedAt": "2026-12-20T11:00:46.684Z",
+    "upstreamStatus": "alive",
+    "upstreamDetail": "ok",
+    "goneDetectedAt": null,
+    "lastKnownRepoFullName": "UsernameKLNU/PaintExcel"
+  }
+}

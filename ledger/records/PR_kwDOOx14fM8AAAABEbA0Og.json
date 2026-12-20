@@ -1,0 +1,88 @@
+{
+  "schema": "https://gitreceipt.dev/envelope/v0.1",
+  "recordId": "PR_kwDOOx14fM8AAAABEbA0Og",
+  "revision": 1,
+  "canonicalization": "rfc8785",
+  "statement": {
+    "_type": "https://in-toto.io/Statement/v1",
+    "subject": [
+      {
+        "name": "github:pr:PR_kwDOOx14fM8AAAABEbA0Og",
+        "digest": {
+          "sha256": "908347e25e77112ef476ab566bbefaae82d848d3df9b339905b0ebada706c63f",
+          "sha384": "ebe1c7b3c13ae670fbd463b1a87eec3355121e924ae38dc21931975ff915c85339ea967d999bcf0fb5aebcd6e437ca82",
+          "sha3_256": "5153ca475e3af0e69c6fdb5ee0870cbf5a1f9bbec1cbeb568204eb34c348b206"
+        }
+      }
+    ],
+    "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+    "predicate": {
+      "capturedAt": "2026-12-20T11:00:46.684Z",
+      "captureMode": "backfill",
+      "collector": {
+        "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+        "workflowSha": "e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+        "apiOrigin": "https://api.github.com"
+      },
+      "contributor": {
+        "platform": "github",
+        "userId": 67494671,
+        "loginAtCapture": "Aether-254",
+        "accountType": "User"
+      },
+      "repository": {
+        "repoId": 991787132,
+        "nodeId": "R_kgDOOx14fA",
+        "fullNameAtCapture": "linux-do/cdk",
+        "ownerId": 160804563,
+        "ownerType": "Organization",
+        "isExternal": true,
+        "isFork": false,
+        "createdAt": "2025-05-28T06:38:57Z",
+        "starsAtCapture": 770,
+        "primaryLanguage": "TypeScript",
+        "licenseSpdx": "MIT"
+      },
+      "pullRequest": {
+        "nodeId": "PR_kwDOOx14fM8AAAABEbA0Og",
+        "number": 201,
+        "title": "perf(frontend): reduce main-thread work while dock dialogs are open",
+        "state": "MERGED",
+        "createdAt": "2026-09-21T12:57:05Z",
+        "mergedAt": "2026-10-09T03:38:00Z",
+        "closedAt": "2026-10-09T03:38:00Z",
+        "baseRefName": "master",
+        "headCommitSha": "51bbdc2d816758bbdd795520936a18ed08b9a022",
+        "mergeCommitSha": "b972cdb7a7537edfdeec41464700a66aeb24db25",
+        "gitObjects": {
+          "mergeCommitTreeSha": "56bc1f5665c23b90217554da338b9777a3a81feb",
+          "mergeCommitParentShas": [
+            "6d947d26a76b94d9c63531ac932c2d0a1e2c06ff",
+            "51bbdc2d816758bbdd795520936a18ed08b9a022"
+          ]
+        },
+        "mergedBy": {
+          "userId": 175597134,
+          "loginAtCapture": "yyg-max"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "additions": 70,
+        "deletions": 47,
+        "changedFiles": 4,
+        "diffStatus": "hashed",
+        "diffSizeBytes": 9106
+      },
+      "privateArchive": null
+    }
+  },
+  "bundle": null,
+  "extraSignatures": [],
+  "temporalAnchors": [],
+  "latestObservation": {
+    "checkedAt": "2026-12-20T11:00:46.684Z",
+    "upstreamStatus": "alive",
+    "upstreamDetail": "ok",
+    "goneDetectedAt": null,
+    "lastKnownRepoFullName": "linux-do/cdk"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "https://gitreceipt.dev/origin-receipt/v0.2",
+  "recordId": "PR_kwDOGs3MB84xUxvp",
+  "commitSha": "d6e9cdd1290a35e1586305159863904898ce6e1a",
+  "payload": "tree 4e1247a2ca9f2e5af8549cb3d1ffa0e65c8b0861\nparent 011bea09b8cf64062c6b90107425586057660db2\nparent 1f91377bb65e42bb09cd2658ab0360b0759d0024\nauthor 钱熙宸 <67494671+got991@users.noreply.github.com> 1642685160 +0800\ncommitter GitHub <noreply@github.com> 1642685160 +0800\n\nMerge pull request #3 from got991/add-license-1\n\nCreate LICENSE",
+  "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsBcBAABCAAQBQJh6WLoCRBK7hj4Ov3rIwAAqO0IAH+blWGbO12EQwAefaOC+JX8\nb5zew7aY+U/5Y+PdbjkBNxtQoj3fdRDOzbits/xdJQbJ+CEGcyzyxmcoK2UQDdzm\nVUrVVPamZbDrjkhb3lpahmhAuYa9QoWaGNClcfhm1K3DsPekw1n/xHzqiZsNmnXv\npOUg5hpYrYeVhaEk5AKsSxiDfk33bprRN62DDc2aVEfRjt/mRRkjUtFcl38TcAwM\ns6VKK0GPtfQb2nSMSzpAeaLpz+lF4cFSKSHx3EIS9D4GhY42AVJ1hxdSv/BaS/dd\nuD2Rn54xRr8R1PaU9xc9MHSp3Na88ZvSpSGKf0ShcZRx+ttILXBFhLnxKalOG2A=\n=980S\n-----END PGP SIGNATURE-----\n"
+}

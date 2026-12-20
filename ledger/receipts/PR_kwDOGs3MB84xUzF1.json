@@ -1,0 +1,7 @@
+{
+  "schema": "https://gitreceipt.dev/origin-receipt/v0.2",
+  "recordId": "PR_kwDOGs3MB84xUzF1",
+  "commitSha": "e597d48bcdc3e835e8e301891b676a3fd30dc9b8",
+  "payload": "tree c793fcfb912b36d6f6f6846cdc25597a1b5158dd\nparent afa521671b7316240306676d38a428e8209f5d44\nparent e7ad9f13228fdd9cbeb2bc36e79d98f8281e928d\nauthor 钱熙宸 <67494671+got991@users.noreply.github.com> 1642685522 +0800\ncommitter GitHub <noreply@github.com> 1642685522 +0800\n\nMerge pull request #5 from got991/got991-patch-1\n\nCreate CONTRIBUTING.md",
+  "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsBcBAABCAAQBQJh6WRSCRBK7hj4Ov3rIwAAwAcIAJ2gu+rzluHzuKEfXNu1XQrm\nX2apYE2npJiuua7utqt6LH2qSx/vduMuBgsyTkuU6iEqeO6NP40WJNzOm6NHS999\n8Ktof2VFM6Xq2OR6zHEO5+vOL+U97b5n+11HT308NzLs66Bxc0Vlqav1+ey8FbWd\n6VjxgxTpRjOMnGCyWLD5L28OD3gHm72fxNc4sijW9zuJalWIgMVzYEaK7EZTlGQP\n+P4YPn8ez4trX6MmLLyqd9jywySCyJo6QFDuzh6Ym9Mx5UEG2xnrxoGOlRg4TMoK\n+ogGQbxIz0fS9oKXAjHsM52i+PGqkcQdyq11O4RJDTgYZztXDxwXjlid3qJjgIc=\n=AeyH\n-----END PGP SIGNATURE-----\n"
+}

@@ -1,0 +1,87 @@
+{
+  "schema": "https://gitreceipt.dev/envelope/v0.1",
+  "recordId": "PR_kwDOVQ-SJs8AAAABKhUU1g",
+  "revision": 1,
+  "canonicalization": "rfc8785",
+  "statement": {
+    "_type": "https://in-toto.io/Statement/v1",
+    "subject": [
+      {
+        "name": "github:pr:PR_kwDOVQ-SJs8AAAABKhUU1g",
+        "digest": {
+          "sha256": "6d80e90befd6b4ad1a60abbc001c3b75adaa21d6edaf649bfc8a50ce3f174ae7",
+          "sha384": "a95f4bf60bef69c09e1a1ca0b975e6b58df7d2fc6b5c92efb12c59de5e27901accaa3d6822401263a168de4ddd989fe9",
+          "sha3_256": "cee44c69f07bbadbf4712f0493a5481c4a6eab70ad0e3fb8bb7229284c6ee5ea"
+        }
+      }
+    ],
+    "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+    "predicate": {
+      "capturedAt": "2026-12-20T11:00:46.684Z",
+      "captureMode": "backfill",
+      "collector": {
+        "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+        "workflowSha": "e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+        "apiOrigin": "https://api.github.com"
+      },
+      "contributor": {
+        "platform": "github",
+        "userId": 67494671,
+        "loginAtCapture": "Aether-254",
+        "accountType": "User"
+      },
+      "repository": {
+        "repoId": 1427083814,
+        "nodeId": "R_kgDOVQ-SJg",
+        "fullNameAtCapture": "AetherLauncher-org/Aether-Launcher",
+        "ownerId": 345405596,
+        "ownerType": "Organization",
+        "isExternal": true,
+        "isFork": false,
+        "createdAt": "2026-10-20T13:44:17Z",
+        "starsAtCapture": 4,
+        "primaryLanguage": "Rust",
+        "licenseSpdx": "Apache-2.0"
+      },
+      "pullRequest": {
+        "nodeId": "PR_kwDOVQ-SJs8AAAABKhUU1g",
+        "number": 24,
+        "title": "feat(download): add the production HTTP transport behind an injectable kernel",
+        "state": "MERGED",
+        "createdAt": "2026-10-25T02:03:18Z",
+        "mergedAt": "2026-10-25T04:21:05Z",
+        "closedAt": "2026-10-25T04:21:05Z",
+        "baseRefName": "integration/pr12-pr13",
+        "headCommitSha": "abe43031e746c411a6382a96d522a3608485c7b7",
+        "mergeCommitSha": "92a8085e38e9166e4e03574847336058f0970300",
+        "gitObjects": {
+          "mergeCommitTreeSha": "c083d8c741726f810494ef4bc0890a440632f248",
+          "mergeCommitParentShas": [
+            "5cfe32259c859cd06998095f006906d5fef4d659"
+          ]
+        },
+        "mergedBy": {
+          "userId": 67494671,
+          "loginAtCapture": "Aether-254"
+        },
+        "authorAssociation": "COLLABORATOR",
+        "additions": 1634,
+        "deletions": 10,
+        "changedFiles": 6,
+        "diffStatus": "hashed",
+        "diffSizeBytes": 66201
+      },
+      "privateArchive": null
+    }
+  },
+  "bundle": null,
+  "extraSignatures": [],
+  "temporalAnchors": [],
+  "latestObservation": {
+    "checkedAt": "2026-12-20T11:00:46.684Z",
+    "upstreamStatus": "alive",
+    "upstreamDetail": "ok",
+    "goneDetectedAt": null,
+    "lastKnownRepoFullName": "AetherLauncher-org/Aether-Launcher"
+  }
+}

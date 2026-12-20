@@ -1,0 +1,88 @@
+{
+  "schema": "https://gitreceipt.dev/envelope/v0.1",
+  "recordId": "PR_kwDOQK2VMM7DOX2N",
+  "revision": 1,
+  "canonicalization": "rfc8785",
+  "statement": {
+    "_type": "https://in-toto.io/Statement/v1",
+    "subject": [
+      {
+        "name": "github:pr:PR_kwDOQK2VMM7DOX2N",
+        "digest": {
+          "sha256": "456c28379f80da9c862a827b2a787c47c4b34e5ae35fefb8a41d7a7e02fd6e35",
+          "sha384": "3988a708601b0af377a7967b968afc98cbd8dd3f2b49654062c9677fbd543822e25ace265a729e57e49344b3b19ad553",
+          "sha3_256": "4dd30754b89d202088a081d8aa3cb527938d7b93ba8bd1b789269e431a8c6f49"
+        }
+      }
+    ],
+    "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+    "predicate": {
+      "capturedAt": "2026-12-20T11:00:46.684Z",
+      "captureMode": "backfill",
+      "collector": {
+        "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+        "workflowSha": "e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+        "apiOrigin": "https://api.github.com"
+      },
+      "contributor": {
+        "platform": "github",
+        "userId": 67494671,
+        "loginAtCapture": "Aether-254",
+        "accountType": "User"
+      },
+      "repository": {
+        "repoId": 1085117744,
+        "nodeId": "R_kgDOQK2VMA",
+        "fullNameAtCapture": "CraftAmethyst/Tritium",
+        "ownerId": 230208256,
+        "ownerType": "Organization",
+        "isExternal": true,
+        "isFork": false,
+        "createdAt": "2025-10-28T15:54:35Z",
+        "starsAtCapture": 17,
+        "primaryLanguage": "Java",
+        "licenseSpdx": "MIT"
+      },
+      "pullRequest": {
+        "nodeId": "PR_kwDOQK2VMM7DOX2N",
+        "number": 46,
+        "title": "去除 AI 提示词注入/1.21",
+        "state": "MERGED",
+        "createdAt": "2026-02-12T09:37:44Z",
+        "mergedAt": "2026-02-12T10:42:13Z",
+        "closedAt": "2026-02-12T10:42:14Z",
+        "baseRefName": "1.21",
+        "headCommitSha": "ecc0f620bed3319e0ec198b753eae4ed4fd732ed",
+        "mergeCommitSha": "f89ffab65c838c6705ce18a437f86475a712a03c",
+        "gitObjects": {
+          "mergeCommitTreeSha": "2992f697eb6bc4631931393cdc1317b831d1e22a",
+          "mergeCommitParentShas": [
+            "47a524fdf45beff4a289f0a14764c7914a5f57da",
+            "ecc0f620bed3319e0ec198b753eae4ed4fd732ed"
+          ]
+        },
+        "mergedBy": {
+          "userId": 98728586,
+          "loginAtCapture": "QianMo0721"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "additions": 1,
+        "deletions": 82,
+        "changedFiles": 2,
+        "diffStatus": "hashed",
+        "diffSizeBytes": 5490
+      },
+      "privateArchive": null
+    }
+  },
+  "bundle": null,
+  "extraSignatures": [],
+  "temporalAnchors": [],
+  "latestObservation": {
+    "checkedAt": "2026-12-20T11:00:46.684Z",
+    "upstreamStatus": "archived",
+    "upstreamDetail": "archived",
+    "goneDetectedAt": null,
+    "lastKnownRepoFullName": "CraftAmethyst/Tritium"
+  }
+}

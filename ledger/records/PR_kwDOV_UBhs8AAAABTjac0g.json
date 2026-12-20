@@ -1,0 +1,87 @@
+{
+  "schema": "https://gitreceipt.dev/envelope/v0.1",
+  "recordId": "PR_kwDOV_UBhs8AAAABTjac0g",
+  "revision": 1,
+  "canonicalization": "rfc8785",
+  "statement": {
+    "_type": "https://in-toto.io/Statement/v1",
+    "subject": [
+      {
+        "name": "github:pr:PR_kwDOV_UBhs8AAAABTjac0g",
+        "digest": {
+          "sha256": "45e60504deceac289b0b25b7a0b6613701d970aff451ddbba0119b1ed63c29db",
+          "sha384": "e80344e54b73cff8bdeb291a1baacd42ba90439dba9baa43c0c63f3411741e371514671f553c09263e10bfb65bd7d6e9",
+          "sha3_256": "1a1a4b20705b0573981729f52108a90e66ad7992fdff8aa0b1f47dcac675b70b"
+        }
+      }
+    ],
+    "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+    "predicate": {
+      "capturedAt": "2026-12-20T11:00:46.684Z",
+      "captureMode": "backfill",
+      "collector": {
+        "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+        "workflowSha": "e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+        "apiOrigin": "https://api.github.com"
+      },
+      "contributor": {
+        "platform": "github",
+        "userId": 67494671,
+        "loginAtCapture": "Aether-254",
+        "accountType": "User"
+      },
+      "repository": {
+        "repoId": 1475674502,
+        "nodeId": "R_kgDOV_UBhg",
+        "fullNameAtCapture": "Aetherfield/gmdj",
+        "ownerId": 354842450,
+        "ownerType": "Organization",
+        "isExternal": true,
+        "isFork": false,
+        "createdAt": "2026-11-28T14:40:53Z",
+        "starsAtCapture": 0,
+        "primaryLanguage": "TypeScript",
+        "licenseSpdx": null
+      },
+      "pullRequest": {
+        "nodeId": "PR_kwDOV_UBhs8AAAABTjac0g",
+        "number": 3,
+        "title": "refactor: 重构 /#/me 与登录/注册/重置密码流程，接入路由守卫与主题切换",
+        "state": "MERGED",
+        "createdAt": "2026-12-02T13:15:41Z",
+        "mergedAt": "2026-12-02T13:17:11Z",
+        "closedAt": "2026-12-02T13:17:11Z",
+        "baseRefName": "main",
+        "headCommitSha": "1d4bce98ff2e7ebc5d436224f635f3fbce78e048",
+        "mergeCommitSha": "b930a62a4bc5217561497607c018343eb56be4d0",
+        "gitObjects": {
+          "mergeCommitTreeSha": "2f2f02a82ba692e7b4b41b629a7a4f125d362020",
+          "mergeCommitParentShas": [
+            "0b04f355e2534eb25162afeefb38d4671b5c88f6"
+          ]
+        },
+        "mergedBy": {
+          "userId": 67494671,
+          "loginAtCapture": "Aether-254"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "additions": 1547,
+        "deletions": 352,
+        "changedFiles": 47,
+        "diffStatus": "hashed",
+        "diffSizeBytes": 861478
+      },
+      "privateArchive": null
+    }
+  },
+  "bundle": null,
+  "extraSignatures": [],
+  "temporalAnchors": [],
+  "latestObservation": {
+    "checkedAt": "2026-12-20T11:00:46.684Z",
+    "upstreamStatus": "alive",
+    "upstreamDetail": "ok",
+    "goneDetectedAt": null,
+    "lastKnownRepoFullName": "Aetherfield/gmdj"
+  }
+}

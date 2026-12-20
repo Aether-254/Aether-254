@@ -1,0 +1,86 @@
+{
+  "schema": "https://gitreceipt.dev/envelope/v0.1",
+  "recordId": "PR_kwDOMgxih85_TCEg",
+  "revision": 1,
+  "canonicalization": "rfc8785",
+  "statement": {
+    "_type": "https://in-toto.io/Statement/v1",
+    "subject": [
+      {
+        "name": "github:pr:PR_kwDOMgxih85_TCEg",
+        "digest": {
+          "gitCommit": "045568c20fe2678c5d7cf023ca88139d461e1c07"
+        }
+      }
+    ],
+    "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+    "predicate": {
+      "capturedAt": "2026-12-20T11:00:46.684Z",
+      "captureMode": "backfill",
+      "collector": {
+        "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+        "workflowSha": "e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+        "apiOrigin": "https://api.github.com"
+      },
+      "contributor": {
+        "platform": "github",
+        "userId": 67494671,
+        "loginAtCapture": "Aether-254",
+        "accountType": "User"
+      },
+      "repository": {
+        "repoId": 839672455,
+        "nodeId": "R_kgDOMgxihw",
+        "fullNameAtCapture": "Yanlite/ui_substitution",
+        "ownerId": 140497871,
+        "ownerType": "User",
+        "isExternal": true,
+        "isFork": false,
+        "createdAt": "2024-08-08T05:15:01Z",
+        "starsAtCapture": 3,
+        "primaryLanguage": "mcfunction",
+        "licenseSpdx": "GPL-3.0"
+      },
+      "pullRequest": {
+        "nodeId": "PR_kwDOMgxih85_TCEg",
+        "number": 2,
+        "title": "解压rar文件",
+        "state": "MERGED",
+        "createdAt": "2024-10-21T10:26:09Z",
+        "mergedAt": "2026-02-27T01:16:52Z",
+        "closedAt": "2026-02-27T01:16:52Z",
+        "baseRefName": "main",
+        "headCommitSha": "8d8b558ad25ccbbb673277d24edd8bfda4311ab7",
+        "mergeCommitSha": "045568c20fe2678c5d7cf023ca88139d461e1c07",
+        "gitObjects": {
+          "mergeCommitTreeSha": "843723135daae3f8273f92ecab3ccf6dc02cdc93",
+          "mergeCommitParentShas": [
+            "83a6ca9a68693c24da3d48c449b0225d3be8a688",
+            "8d8b558ad25ccbbb673277d24edd8bfda4311ab7"
+          ]
+        },
+        "mergedBy": {
+          "userId": 140497871,
+          "loginAtCapture": "Yanlite"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "additions": 36447,
+        "deletions": 3,
+        "changedFiles": 4623,
+        "diffStatus": "too_large",
+        "diffSizeBytes": null
+      },
+      "privateArchive": null
+    }
+  },
+  "bundle": null,
+  "extraSignatures": [],
+  "temporalAnchors": [],
+  "latestObservation": {
+    "checkedAt": "2026-12-20T11:00:46.684Z",
+    "upstreamStatus": "alive",
+    "upstreamDetail": "ok",
+    "goneDetectedAt": null,
+    "lastKnownRepoFullName": "Yanlite/ui_substitution"
+  }
+}

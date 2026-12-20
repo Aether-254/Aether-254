@@ -1,0 +1,88 @@
+{
+  "schema": "https://gitreceipt.dev/envelope/v0.1",
+  "recordId": "PR_kwDOQwcQ5s8AAAABHC_14Q",
+  "revision": 1,
+  "canonicalization": "rfc8785",
+  "statement": {
+    "_type": "https://in-toto.io/Statement/v1",
+    "subject": [
+      {
+        "name": "github:pr:PR_kwDOQwcQ5s8AAAABHC_14Q",
+        "digest": {
+          "sha256": "aee8d7cf2d1c0d1e0b1471cbe8d8b7bd8616edf0c7905eae329ff2735b51bac5",
+          "sha384": "8926b4a5efde5f60ad161b376c743ccdc728d5575879059b44633b337a69bbad07eeb2b005dc2feb33088e089d70d662",
+          "sha3_256": "e19da1625bbcb8c5e63216c6113fb5d889a238e0d52bd25677a4e1ad9f2e4d16"
+        }
+      }
+    ],
+    "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+    "predicate": {
+      "capturedAt": "2026-12-20T11:00:46.684Z",
+      "captureMode": "backfill",
+      "collector": {
+        "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+        "workflowSha": "e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+        "apiOrigin": "https://api.github.com"
+      },
+      "contributor": {
+        "platform": "github",
+        "userId": 67494671,
+        "loginAtCapture": "Aether-254",
+        "accountType": "User"
+      },
+      "repository": {
+        "repoId": 1124536550,
+        "nodeId": "R_kgDOQwcQ5g",
+        "fullNameAtCapture": "small-lovely-cat/credit",
+        "ownerId": 77799160,
+        "ownerType": "User",
+        "isExternal": true,
+        "isFork": true,
+        "createdAt": "2025-12-29T07:24:17Z",
+        "starsAtCapture": 0,
+        "primaryLanguage": "TypeScript",
+        "licenseSpdx": "Apache-2.0"
+      },
+      "pullRequest": {
+        "nodeId": "PR_kwDOQwcQ5s8AAAABHC_14Q",
+        "number": 1,
+        "title": "fix(redenvelope): address claim risk review feedback",
+        "state": "MERGED",
+        "createdAt": "2026-10-07T04:17:56Z",
+        "mergedAt": "2026-10-11T08:02:39Z",
+        "closedAt": "2026-10-11T08:02:39Z",
+        "baseRefName": "feat-red-envelope",
+        "headCommitSha": "7a3eccf7526a244a057199cf69122247aee7a517",
+        "mergeCommitSha": "b0e38209cbea6f27b2da884b7af1eddf2a568498",
+        "gitObjects": {
+          "mergeCommitTreeSha": "d0f203ecc0afcf1357da8ee92f6d8e50285aaceb",
+          "mergeCommitParentShas": [
+            "de395be400043370780d1eabe0d4e21e3edce97f",
+            "7a3eccf7526a244a057199cf69122247aee7a517"
+          ]
+        },
+        "mergedBy": {
+          "userId": 77799160,
+          "loginAtCapture": "small-lovely-cat"
+        },
+        "authorAssociation": "NONE",
+        "additions": 40,
+        "deletions": 9,
+        "changedFiles": 6,
+        "diffStatus": "hashed",
+        "diffSizeBytes": 5327
+      },
+      "privateArchive": null
+    }
+  },
+  "bundle": null,
+  "extraSignatures": [],
+  "temporalAnchors": [],
+  "latestObservation": {
+    "checkedAt": "2026-12-20T11:00:46.684Z",
+    "upstreamStatus": "alive",
+    "upstreamDetail": "ok",
+    "goneDetectedAt": null,
+    "lastKnownRepoFullName": "small-lovely-cat/credit"
+  }
+}

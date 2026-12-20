@@ -1,0 +1,44 @@
+{
+  "schema": "https://gitreceipt.dev/manifest/v0.1",
+  "generatedAt": "2026-12-20T11:00:46.684Z",
+  "attestationMode": "p1-attested",
+  "contributor": {
+    "userId": 67494671,
+    "login": "Aether-254"
+  },
+  "syncState": {
+    "backfillCompleted": true,
+    "backfillCursorYear": null,
+    "backfillProgress": {
+      "discovered": 77,
+      "processed": 62
+    },
+    "lastIncrementalCursor": "2026-12-20T11:00:46.684Z",
+    "lastHeartbeatAt": "2026-12-20T11:00:46.684Z",
+    "lastProbeAt": null
+  },
+  "stats": {
+    "totalExternalMergedPRs": 62,
+    "attestedMergedPRs": 62,
+    "retainedUnverifiedCount": 0,
+    "uniqueExternalRepos": 10,
+    "anchoredRecords": 0,
+    "pendingAnchorRecords": 0,
+    "upstreamAliveRepos": 9,
+    "upstreamArchivedRepos": 1,
+    "upstreamGoneRepos": 0,
+    "latestConfirmedBitcoinBlock": null
+  },
+  "displayFilters": {
+    "theme": "receipt",
+    "minStars": 0,
+    "topRepos": 5,
+    "excludeSelfMerged": true,
+    "blacklistedRepoIds": [],
+    "showStats": false,
+    "shownCount": 13,
+    "collectedCount": 62,
+    "attestedCount": 62
+  },
+  "policyVersion": "2026.12"
+}

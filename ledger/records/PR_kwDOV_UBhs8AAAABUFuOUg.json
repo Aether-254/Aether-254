@@ -1,0 +1,87 @@
+{
+  "schema": "https://gitreceipt.dev/envelope/v0.1",
+  "recordId": "PR_kwDOV_UBhs8AAAABUFuOUg",
+  "revision": 1,
+  "canonicalization": "rfc8785",
+  "statement": {
+    "_type": "https://in-toto.io/Statement/v1",
+    "subject": [
+      {
+        "name": "github:pr:PR_kwDOV_UBhs8AAAABUFuOUg",
+        "digest": {
+          "sha256": "5230ae6b277d914dadc9f2d3ee2ccbf7f5eb22be200e3ff6cea76465a42529b1",
+          "sha384": "622ec2ef61ebed37300f3790102ed20709184689c312973bd81215b245e6a2da2bdf266b1a7b6b13e6ff223e589d98fb",
+          "sha3_256": "cbf346b7d7a732c184038007ff0adb2516dc75cbab02c49b9e3f92b033d31167"
+        }
+      }
+    ],
+    "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+    "predicate": {
+      "capturedAt": "2026-12-20T11:00:46.684Z",
+      "captureMode": "backfill",
+      "collector": {
+        "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+        "workflowSha": "e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+        "apiOrigin": "https://api.github.com"
+      },
+      "contributor": {
+        "platform": "github",
+        "userId": 67494671,
+        "loginAtCapture": "Aether-254",
+        "accountType": "User"
+      },
+      "repository": {
+        "repoId": 1475674502,
+        "nodeId": "R_kgDOV_UBhg",
+        "fullNameAtCapture": "Aetherfield/gmdj",
+        "ownerId": 354842450,
+        "ownerType": "Organization",
+        "isExternal": true,
+        "isFork": false,
+        "createdAt": "2026-11-28T14:40:53Z",
+        "starsAtCapture": 0,
+        "primaryLanguage": "TypeScript",
+        "licenseSpdx": null
+      },
+      "pullRequest": {
+        "nodeId": "PR_kwDOV_UBhs8AAAABUFuOUg",
+        "number": 16,
+        "title": "chore: add wechat domain verification file",
+        "state": "MERGED",
+        "createdAt": "2026-12-04T08:34:32Z",
+        "mergedAt": "2026-12-04T08:36:12Z",
+        "closedAt": "2026-12-04T08:36:12Z",
+        "baseRefName": "main",
+        "headCommitSha": "876256fe1980493ccbbedbf390e655fbd77c330d",
+        "mergeCommitSha": "acb1c89eaa349238728a5b1214fdae0d965dde1e",
+        "gitObjects": {
+          "mergeCommitTreeSha": "cc8ec96d05c0a373e659a5ec44fcbad80d0af830",
+          "mergeCommitParentShas": [
+            "48ca061aecfa3f3b541ee7c862fc01d02a847b87"
+          ]
+        },
+        "mergedBy": {
+          "userId": 67494671,
+          "loginAtCapture": "Aether-254"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "additions": 15,
+        "deletions": 3,
+        "changedFiles": 3,
+        "diffStatus": "hashed",
+        "diffSizeBytes": 1374
+      },
+      "privateArchive": null
+    }
+  },
+  "bundle": null,
+  "extraSignatures": [],
+  "temporalAnchors": [],
+  "latestObservation": {
+    "checkedAt": "2026-12-20T11:00:46.684Z",
+    "upstreamStatus": "alive",
+    "upstreamDetail": "ok",
+    "goneDetectedAt": null,
+    "lastKnownRepoFullName": "Aetherfield/gmdj"
+  }
+}
