@@ -1,0 +1,25 @@
+name: GitReceipt Sync
+
+on:
+  push:
+    branches: ['main']
+    paths:
+      - '.github/workflows/gitreceipt.yml'
+  schedule:
+    - cron: '54 2 * * *' # Randomized minute to avoid thundering herd
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  id-token: write
+
+jobs:
+  sync:
+    uses: gitreceipt/gitreceipt/.github/workflows/sync.yml@e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce # v0.2.1
+    with:
+      theme: receipt
+      locale: zh-CN
+      min_stars: 0
+      top_repos: 5
+      exclude_self_merged: true
+      show_stats: false

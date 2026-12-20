@@ -1,3 +1,16 @@
+<!-- GITRECEIPT:START -->
+<a href="https://github.com/Aether-254/Aether-254/tree/gitreceipt-data">
+  <picture>
+    <source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aether-254/Aether-254/gitreceipt-data/cards/compact-dark.svg" />
+    <source media="(max-width: 540px)" srcset="https://raw.githubusercontent.com/Aether-254/Aether-254/gitreceipt-data/cards/compact-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aether-254/Aether-254/gitreceipt-data/cards/summary-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Aether-254/Aether-254/gitreceipt-data/cards/summary-light.svg" />
+    <img alt="Aether-254 的 GitReceipt 外部仓库已合并 PR 汇总" src="https://raw.githubusercontent.com/Aether-254/Aether-254/gitreceipt-data/cards/summary-light.svg" />
+  </picture>
+</a>
+<p><sub><a href="https://gitreceipt.org/?u=Aether-254&amp;lang=zh">验证这张凭条</a> · <a href="https://raw.githubusercontent.com/Aether-254/Aether-254/gitreceipt-data/ledger/snapshot-bundle.json">下载离线快照</a></sub></p>
+<!-- GITRECEIPT:END -->
+
 <div align="center">
 
 # Aether_254
