@@ -1,0 +1,87 @@
+{
+  "schema": "https://gitreceipt.dev/envelope/v0.1",
+  "recordId": "PR_kwDOVu2ZIM8AAAABYd1EWQ",
+  "revision": 1,
+  "canonicalization": "rfc8785",
+  "statement": {
+    "_type": "https://in-toto.io/Statement/v1",
+    "subject": [
+      {
+        "name": "github:pr:PR_kwDOVu2ZIM8AAAABYd1EWQ",
+        "digest": {
+          "sha256": "71895e849a89e7b1e07c0f9379e377d331ef096bc8590922fa91e2904e96e3ae",
+          "sha384": "d71f558feaa5988492d7fececfa740536cb3c2666f98dbfa9c87d7d68ef97a24dabd864472e4c33fd2c3599176547b85",
+          "sha3_256": "08de65114171d4693e4c2b7da135e8288f58883e5e433f1ec7c5e483d122932f"
+        }
+      }
+    ],
+    "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+    "predicate": {
+      "capturedAt": "2026-12-21T09:47:41.453Z",
+      "captureMode": "incremental",
+      "collector": {
+        "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+        "workflowSha": "e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+        "apiOrigin": "https://api.github.com"
+      },
+      "contributor": {
+        "platform": "github",
+        "userId": 67494671,
+        "loginAtCapture": "Aether-254",
+        "accountType": "User"
+      },
+      "repository": {
+        "repoId": 1458411808,
+        "nodeId": "R_kgDOVu2ZIA",
+        "fullNameAtCapture": "Aetherfield/hb-cli",
+        "ownerId": 354842450,
+        "ownerType": "Organization",
+        "isExternal": true,
+        "isFork": false,
+        "createdAt": "2026-11-15T03:36:44Z",
+        "starsAtCapture": 2,
+        "primaryLanguage": "Go",
+        "licenseSpdx": "MIT"
+      },
+      "pullRequest": {
+        "nodeId": "PR_kwDOVu2ZIM8AAAABYd1EWQ",
+        "number": 40,
+        "title": "mcp: fix what trying it in Claude Code turned up",
+        "state": "MERGED",
+        "createdAt": "2026-12-20T14:29:46Z",
+        "mergedAt": "2026-12-20T14:33:56Z",
+        "closedAt": "2026-12-20T14:33:56Z",
+        "baseRefName": "main",
+        "headCommitSha": "9acb1fa9a9fa1361ebc25376ada9bfed9b864d9c",
+        "mergeCommitSha": "12cdd6b832e61d6db3322c2ce6eb96a713a446b5",
+        "gitObjects": {
+          "mergeCommitTreeSha": "0d4ce5a903949dedfedb8d283bba0cf1746ab4e7",
+          "mergeCommitParentShas": [
+            "9d09a7b6f69854b85c9b4baa8644bfa1e6771b88"
+          ]
+        },
+        "mergedBy": {
+          "userId": 67494671,
+          "loginAtCapture": "Aether-254"
+        },
+        "authorAssociation": "CONTRIBUTOR",
+        "additions": 182,
+        "deletions": 60,
+        "changedFiles": 8,
+        "diffStatus": "hashed",
+        "diffSizeBytes": 23610
+      },
+      "privateArchive": null
+    }
+  },
+  "bundle": null,
+  "extraSignatures": [],
+  "temporalAnchors": [],
+  "latestObservation": {
+    "checkedAt": "2026-12-21T09:47:41.453Z",
+    "upstreamStatus": "alive",
+    "upstreamDetail": "ok",
+    "goneDetectedAt": null,
+    "lastKnownRepoFullName": "Aetherfield/hb-cli"
+  }
+}

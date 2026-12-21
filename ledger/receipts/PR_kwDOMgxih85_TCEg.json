@@ -1,0 +1,7 @@
+{
+  "schema": "https://gitreceipt.dev/origin-receipt/v0.2",
+  "recordId": "PR_kwDOMgxih85_TCEg",
+  "commitSha": "045568c20fe2678c5d7cf023ca88139d461e1c07",
+  "payload": "tree 843723135daae3f8273f92ecab3ccf6dc02cdc93\nparent 83a6ca9a68693c24da3d48c449b0225d3be8a688\nparent 8d8b558ad25ccbbb673277d24edd8bfda4311ab7\nauthor YanLite <140497871+Emperor-Yan@users.noreply.github.com> 1772155012 +0800\ncommitter GitHub <noreply@github.com> 1772155012 +0800\n\nMerge pull request #2 from Aether-254/main\n\n解压rar文件",
+  "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJpoPCECRC1aQ7uu5UhlAAAmYQQAGcy0julQq0BBoMhnoQ1I2K0\nNBX+NagUF/KMwHZtrLioHTuWK5h7Y5Aeiny4FMmEHmVpLDdgX6c7aAqDePAZvpn9\nAoUx0g6QRgiYjoswfIZpfOBdd8u3e3K+Mk0WwTfnoXfCCkjCuITcqEtKGfhcE0nQ\nYE+pAL35+Q+NZqKJ/S/rBYkGAg9KS34d3idrfOYAjArY1X0pxnn2DaeU3wPt4wlv\n/20N+lFnwlKQRm4StATKLPBBtaeCAEBGL2CI5ROQkdpHK4s788tDGHBc19dA4Tp/\nJBZUwlqSUUXhU/pday5NRlAdDEbrWwHSn7xtlO8tSghxzIcjah+3o4evUOGi1FnZ\nnd2gWDA8DMNDcy37QyL5XfrmW63mzoVPoujtrKS67qOZEX7fLag/e10Xxh5FGa2Y\nlRKBFJ17H8VMP6KVXvI1OLom0RmYcMq07Zu9xIxJj3qqV8rz2iiMX753XI2DCvuM\nEuslHW6032dKArwIhtD07cbwX31jJz9Lgp7+cb33IHc2Fxg1/dq0sUtSDcyvyD1P\nMt8hHg5I7V6pI0Vru9VDYE1o3Yipx+qzImmQ9+7pHJp5n5lrqkxSkCb4VwhtofM+\nRIsfkE3kF41KcvblZaaLU0m21coVS3BAM7rNeKnxvgkXgHLMi1M1BXSSyRP5y/Zo\n0Reccv4pBkk3QsWUPm9E\n=hldz\n-----END PGP SIGNATURE-----\n"
+}

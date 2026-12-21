@@ -1,7 +1,7 @@
 {
   "schema": "https://gitreceipt.dev/snapshot-bundle/v0.2",
   "format": "snapshot",
-  "generatedAt": "2026-12-20T11:00:46.684Z",
+  "generatedAt": "2026-12-21T09:47:41.453Z",
   "head": {
     "schema": "https://gitreceipt.dev/envelope/v0.1",
     "canonicalization": "rfc8785",
@@ -9,11 +9,11 @@
       "mediaType": "application/vnd.dev.sigstore.bundle.v0.3+json",
       "verificationMaterial": {
         "certificate": {
-          "rawBytes": "MIIHKzCCBrGgAwIBAgIUA+us9O/VCP4gpfZyYEz8n8+ZN8AwCgYIKoZIzj0EAwMwNzEVMBMGA1UEChMMc2lnc3RvcmUuZGV2MR4wHAYDVQQDExVzaWdzdG9yZS1pbnRlcm1lZGlhdGUwHhcNMjYxMjIwMTEwMTI1WhcNMjYxMjIwMTExMTI1WjAAMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEEKDH4bGE7Nu1OlqlD+FzmRKZ0II1aClBEomnsWmU2AEcZop3PogXDev/PieuT7vtseW1CvBgSgQhZr+Hyn2ieaOCBdAwggXMMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDAzAfBgNVHSMEGDAWgBTf0+nPViQRlvmo2OkoVaLGLhhkPzB6BgNVHREBAf8EcDBuhmxodHRwczovL2dpdGh1Yi5jb20vZ2l0cmVjZWlwdC9naXRyZWNlaXB0Ly5naXRodWIvd29ya2Zsb3dzL3N5bmMueW1sQGU0YzVlYTVjYjhlMzBmZTc2NDU0MjA4NmVhNzRkYjVkZDczY2U2Y2UwOQYKKwYBBAGDvzABAQQraHR0cHM6Ly90b2tlbi5hY3Rpb25zLmdpdGh1YnVzZXJjb250ZW50LmNvbTASBgorBgEEAYO/MAECBARwdXNoMDYGCisGAQQBg78wAQMEKGQyYTI4MDQ5ZTFjMDAzM2YyYzY3YWM0MDY2NGRjZmJlNGQzYmE4ZDgwHQYKKwYBBAGDvzABBAQPR2l0UmVjZWlwdCBTeW5jMCMGCisGAQQBg78wAQUEFUFldGhlci0yNTQvQWV0aGVyLTI1NDAdBgorBgEEAYO/MAEGBA9yZWZzL2hlYWRzL21haW4wOwYKKwYBBAGDvzABCAQtDCtodHRwczovL3Rva2VuLmFjdGlvbnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tMHwGCisGAQQBg78wAQkEbgxsaHR0cHM6Ly9naXRodWIuY29tL2dpdHJlY2VpcHQvZ2l0cmVjZWlwdC8uZ2l0aHViL3dvcmtmbG93cy9zeW5jLnltbEBlNGM1ZWE1Y2I4ZTMwZmU3NjQ1NDIwODZlYTc0ZGI1ZGQ3M2NlNmNlMDgGCisGAQQBg78wAQoEKgwoZTRjNWVhNWNiOGUzMGZlNzY0NTQyMDg2ZWE3NGRiNWRkNzNjZTZjZTAdBgorBgEEAYO/MAELBA8MDWdpdGh1Yi1ob3N0ZWQwOAYKKwYBBAGDvzABDAQqDChodHRwczovL2dpdGh1Yi5jb20vQWV0aGVyLTI1NC9BZXRoZXItMjU0MDgGCisGAQQBg78wAQ0EKgwoZDJhMjgwNDllMWMwMDMzZjJjNjdhYzQwNjY0ZGNmYmU0ZDNiYThkODAfBgorBgEEAYO/MAEOBBEMD3JlZnMvaGVhZHMvbWFpbjAaBgorBgEEAYO/MAEPBAwMCjEzNjEzMjU2MjMwLQYKKwYBBAGDvzABEAQfDB1odHRwczovL2dpdGh1Yi5jb20vQWV0aGVyLTI1NDAYBgorBgEEAYO/MAERBAoMCDY3NDk0NjcxMGkGCisGAQQBg78wARIEWwxZaHR0cHM6Ly9naXRodWIuY29tL0FldGhlci0yNTQvQWV0aGVyLTI1NC8uZ2l0aHViL3dvcmtmbG93cy9naXRyZWNlaXB0LnltbEByZWZzL2hlYWRzL21haW4wOAYKKwYBBAGDvzABEwQqDChkMmEyODA0OWUxYzAwMzNmMmM2N2FjNDA2NjRkY2ZiZTRkM2JhOGQ4MBQGCisGAQQBg78wARQEBgwEcHVzaDBcBgorBgEEAYO/MAEVBE4MTGh0dHBzOi8vZ2l0aHViLmNvbS9BZXRoZXItMjU0L0FldGhlci0yNTQvYWN0aW9ucy9ydW5zLzUwNjE2NTA0ODM2L2F0dGVtcHRzLzEwFgYKKwYBBAGDvzABFgQIDAZwdWJsaWMwUgYKKwYBBAGDvzABGAREDEJyZXBvOkFldGhlci0yNTRANjc0OTQ2NzEvQWV0aGVyLTI1NEAxMzYxMzI1NjIzOnJlZjpyZWZzL2hlYWRzL21haW4wgYoGCisGAQQB1nkCBAIEfAR6AHgAdgDdPTBqxscRMmMZHhyZZzcCokpeuN48rf+HinKALynujgAAAaKTHRHdAAAEAwBHMEUCIQCrXInYNsyJlDsvj1Wrdyj6TVSCJjW9gWKZOP39Ebv7XQIgIr8PqQQe5SxLXmtSPo7s86VD1eAhsvOiW8aS31lS3gowCgYIKoZIzj0EAwMDaAAwZQIwO+PGO3OaJUed4hACdBecOx1buD1z5DSiqhGFBpl4E4I/FPJkWpgGs50FOImHFNiWAjEAxXDDkyI7WqpvAOPnm2B3swOCu9Z2DiqkJgkHMFuXzpnPlo+4Lg9BmSQOw7/KOe9A"
+          "rawBytes": "MIIHMzCCBrmgAwIBAgIUP4R7yiRGYrVmtop3uEi/1gqI7mEwCgYIKoZIzj0EAwMwNzEVMBMGA1UEChMMc2lnc3RvcmUuZGV2MR4wHAYDVQQDExVzaWdzdG9yZS1pbnRlcm1lZGlhdGUwHhcNMjYxMjIxMDk0ODAzWhcNMjYxMjIxMDk1ODAzWjAAMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEqR5F2mhfTBwomYYz/kVnImmSfgNKnHU3Z79vh70okDk7sYJ5Vv2A5KjsWlQPynOjyMJgxRhZO9W0b4Js096t8qOCBdgwggXUMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDAzAfBgNVHSMEGDAWgBTf0+nPViQRlvmo2OkoVaLGLhhkPzB6BgNVHREBAf8EcDBuhmxodHRwczovL2dpdGh1Yi5jb20vZ2l0cmVjZWlwdC9naXRyZWNlaXB0Ly5naXRodWIvd29ya2Zsb3dzL3N5bmMueW1sQGU0YzVlYTVjYjhlMzBmZTc2NDU0MjA4NmVhNzRkYjVkZDczY2U2Y2UwOQYKKwYBBAGDvzABAQQraHR0cHM6Ly90b2tlbi5hY3Rpb25zLmdpdGh1YnVzZXJjb250ZW50LmNvbTAWBgorBgEEAYO/MAECBAhzY2hlZHVsZTA2BgorBgEEAYO/MAEDBChkMmEyODA0OWUxYzAwMzNmMmM2N2FjNDA2NjRkY2ZiZTRkM2JhOGQ4MB0GCisGAQQBg78wAQQED0dpdFJlY2VpcHQgU3luYzAjBgorBgEEAYO/MAEFBBVBZXRoZXItMjU0L0FldGhlci0yNTQwHQYKKwYBBAGDvzABBgQPcmVmcy9oZWFkcy9tYWluMDsGCisGAQQBg78wAQgELQwraHR0cHM6Ly90b2tlbi5hY3Rpb25zLmdpdGh1YnVzZXJjb250ZW50LmNvbTB8BgorBgEEAYO/MAEJBG4MbGh0dHBzOi8vZ2l0aHViLmNvbS9naXRyZWNlaXB0L2dpdHJlY2VpcHQvLmdpdGh1Yi93b3JrZmxvd3Mvc3luYy55bWxAZTRjNWVhNWNiOGUzMGZlNzY0NTQyMDg2ZWE3NGRiNWRkNzNjZTZjZTA4BgorBgEEAYO/MAEKBCoMKGU0YzVlYTVjYjhlMzBmZTc2NDU0MjA4NmVhNzRkYjVkZDczY2U2Y2UwHQYKKwYBBAGDvzABCwQPDA1naXRodWItaG9zdGVkMDgGCisGAQQBg78wAQwEKgwoaHR0cHM6Ly9naXRodWIuY29tL0FldGhlci0yNTQvQWV0aGVyLTI1NDA4BgorBgEEAYO/MAENBCoMKGQyYTI4MDQ5ZTFjMDAzM2YyYzY3YWM0MDY2NGRjZmJlNGQzYmE4ZDgwHwYKKwYBBAGDvzABDgQRDA9yZWZzL2hlYWRzL21haW4wGgYKKwYBBAGDvzABDwQMDAoxMzYxMzI1NjIzMC0GCisGAQQBg78wARAEHwwdaHR0cHM6Ly9naXRodWIuY29tL0FldGhlci0yNTQwGAYKKwYBBAGDvzABEQQKDAg2NzQ5NDY3MTBpBgorBgEEAYO/MAESBFsMWWh0dHBzOi8vZ2l0aHViLmNvbS9BZXRoZXItMjU0L0FldGhlci0yNTQvLmdpdGh1Yi93b3JrZmxvd3MvZ2l0cmVjZWlwdC55bWxAcmVmcy9oZWFkcy9tYWluMDgGCisGAQQBg78wARMEKgwoZDJhMjgwNDllMWMwMDMzZjJjNjdhYzQwNjY0ZGNmYmU0ZDNiYThkODAYBgorBgEEAYO/MAEUBAoMCHNjaGVkdWxlMFwGCisGAQQBg78wARUETgxMaHR0cHM6Ly9naXRodWIuY29tL0FldGhlci0yNTQvQWV0aGVyLTI1NC9hY3Rpb25zL3J1bnMvNTA3NzM0MjU5ODQvYXR0ZW1wdHMvMTAWBgorBgEEAYO/MAEWBAgMBnB1YmxpYzBSBgorBgEEAYO/MAEYBEQMQnJlcG86QWV0aGVyLTI1NEA2NzQ5NDY3MS9BZXRoZXItMjU0QDEzNjEzMjU2MjM6cmVmOnJlZnMvaGVhZHMvbWFpbjCBigYKKwYBBAHWeQIEAgR8BHoAeAB2AN09MGrGxxEyYxkeHJlnNwKiSl643jyt/4eKcoAvKe6OAAABopgAQ2EAAAQDAEcwRQIhAI5bKslsmsGDsyA0gojoQ3UWpZbgQJ/iNvgmEC6dbE3cAiBuxLH4ZETZILJ419n78MDLH7z2WW+J+0UxBXe0cUW0wjAKBggqhkjOPQQDAwNoADBlAjEAzE+gADVbYQjqUGhAJrku0o1OOgmo6HJ8TzeF4r+O4ehl6MzolN/XlH3i0UN2ObvbAjBLHEQia/BUHHwLKPoc9EQYdBUeYSF/atPdPiX8xvhSGP6nVTdajXRl8DnoI6n259I="
         },
         "tlogEntries": [
           {
-            "logIndex": "4509314579",
+            "logIndex": "4525942053",
             "logId": {
               "keyId": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0="
             },
@@ -21,55 +21,55 @@
               "kind": "dsse",
               "version": "0.0.1"
             },
-            "integratedTime": "1797764485",
+            "integratedTime": "1797846484",
             "inclusionPromise": {
-              "signedEntryTimestamp": "MEUCIBB+Opm07FSKEomyiUZrGOcJFTRbSi/4kQji3FF5Gf2zAiEAghCyws6T0xG/LpEOnluzsitWzJxa92hsmGfJZZ/DJ98="
+              "signedEntryTimestamp": "MEUCIQDdy98Kijt/GKSYcHLHKMiKgEzrQ09adAOVFmS0yr+TEwIgZY4YU69XKhCHzITXGk8QiezBa3bDbgjVWxAORoUm9ks="
             },
             "inclusionProof": {
-              "logIndex": "162249793",
-              "rootHash": "Xrmzf/mzZKu4zD4iync8XtoihWmIwVbRnjThPPIoUe8=",
-              "treeSize": "162249812",
+              "logIndex": "178877267",
+              "rootHash": "mHIQw61FR1nmjeYuGmRitLfOiES0wMamQL7Nlnkh1KU=",
+              "treeSize": "178877292",
               "hashes": [
-                "k4datDun/6+QmSJcmfgq1jHLfbc4FwMrtjJV3R+4uMA=",
-                "uG9ImQUPLfMFnASeMGoF4yq0IW5Q1S474tqL8qC10Ak=",
-                "kqjQmndpwPbT4sj3gCH1xrFqG8YIPaF7NMwF5pRzp40=",
-                "Hrv1K+88P6Q8GJDtTHfEaSqhihXhocQKpPKsLmpAqmY=",
-                "lQm2BcE8J+mMOxpPkvYFhiYKu6OV90Z75HfLmpJnzBo=",
-                "7krvr88VnQeYCtg7wsU/u7pbUc6pg4S68wp/HO3BH28=",
-                "zHEZgmG0oQc8RSx2WLp1z9qZLmxgV3H5xhOVXSZCd60=",
-                "EoOtEFTxom/5zJ02Mbc63hnJ0xRMTmNQ6so5Gx62sQ8=",
-                "tiM8nSXUr0ST7S9Q3XTakmcmziEBRoL4pS2TBa0ETIQ=",
-                "bi99EN5X90jIXqiXfOx/zQyJQZ448jy8FCK3zq8iilw=",
-                "4JFhdgxMvORSj30QN8cLuO+2FIeW5cO3iv6CG4zXTN4=",
-                "JvkP7SoaxMpYe2dJvMekoQ9yf6oXsl/6UoWDu2cuRLw=",
-                "Z1szZzN+2kY465+K/R6ytfRN0tqNzlN9JX2rOz9bnJQ=",
-                "sHr0S4vM3nB8I+eqnZLqX1x2z/oClQCGgB28xiMTfoM=",
-                "NK20zj5Onk1usNGFpafWWrf+ZVv5yqR7dwGezKC2Jsk=",
-                "Yk/wAtPquocheOqT8JCiBSXrs801BedqBnJj5gJ99Oc=",
-                "+cQdw8NlCwG4q6756EM0PMGIA5BchXFdpF2ScyUf9Es=",
+                "N/o25b0GO+JDrFL7zKvdc30XLL8lT7aleDVv+nvybvM=",
+                "SEiXhf76tqQVkfUz18tQrZKaj1aisynhFHiUfQ4bDsM=",
+                "udzCpHqcjtY9sRUyqcPreSZwskuXvqBm4hGEByVdzKg=",
+                "RC7Vlw4feNrjCvCtZF3L7W3u1525pCf2ylI9io5qVrI=",
+                "FRwokHjQ7SajabBZd7/2FzSill+Rpesz0pdTNSQZeFc=",
+                "QbKs7bD4hqpsdzYE5mXGWanQcGunbO0iikss7B+O9lU=",
+                "pKF2dbAu+d3eX+5hVlfcGIEEMqhOh3z1e09u9C2ROjQ=",
+                "qrph1CfXeOygAIGrsLLv31OLyrQHKGCjY6wE1w8WgOc=",
+                "Srd+GG31D99/ZLIFzheKuBFKjhruBER3TDHw4Q/6Ed4=",
+                "giouQXGobaqNZYHrL/0Yfvh2HkirGc2MQBuqu5MWzvc=",
+                "CNhZa6O+OhfhLCOh6jaHx9XtXkKXJeUy5VlhHDwMVOw=",
+                "m1SmdlWbRrWuOKpkz94VLWMot9o9v3DnFuRGfrOCi8E=",
+                "7OSjED1RZkXiP78qrsn6DxkI33qlZ0Zug67H0l6pGvw=",
+                "8jgcJsX3QbUnpLcXw72tMj/dYerxKGtB/4CMrJQFZog=",
+                "gUKRPnJmilpgPhCQ2EpjIPYTVXir+X6tALC5/WQ8y9k=",
+                "osDUZ7YovyiYT2frKTID4KvAbEH6rAhCdhfHKqVUrdY=",
+                "2wRiXc0MAtDhxap9IJ102BTjNv9KQ8QC0haueELsvpo=",
                 "ZKHphMcJ6pVLak63JHFdYvmO6L2P6tHVXCEq2QXIXaU="
               ],
               "checkpoint": {
-                "envelope": "rekor.sigstore.dev - 4550998590437189948\n162249812\nXrmzf/mzZKu4zD4iync8XtoihWmIwVbRnjThPPIoUe8=\n\n— rekor.sigstore.dev wNI9ajBEAiBUYE1lonJz5HCyFNnoP64ohnw4UmxMOSAD3NQ8rv7LRQIgGqoLh89kKWekWYKCrFYcUgWnmKz/CZhUYGkmiqoDzf4=\n"
+                "envelope": "rekor.sigstore.dev - 4550998590437189948\n178877292\nmHIQw61FR1nmjeYuGmRitLfOiES0wMamQL7Nlnkh1KU=\n\n— rekor.sigstore.dev wNI9ajBGAiEA2eKeHBP/OfpqTgtLBOV53kddphwEDteQgJQvNfv12fMCIQCNz4qe80W3dRpS6/gsofUn3AqF1HP/PtD4Hy3jPgufWg==\n"
               }
             },
-            "canonicalizedBody": "eyJhcGlWZXJzaW9uIjoiMC4wLjEiLCJraW5kIjoiZHNzZSIsInNwZWMiOnsiZW52ZWxvcGVIYXNoIjp7ImFsZ29yaXRobSI6InNoYTI1NiIsInZhbHVlIjoiNWNiNjAwMzgwMmEzMjQ1MWY2MWEyMzJiZjQ1NWIyYjRlZmYyNDVmYzVhODBlNmRkMTg3ZDlhYzA5NjRiNTBmMiJ9LCJwYXlsb2FkSGFzaCI6eyJhbGdvcml0aG0iOiJzaGEyNTYiLCJ2YWx1ZSI6IjMyOTcyNjc5Mzc1ZTRiMjdjMGM5MzkxMTYxMGZjMGVjNjk4ODc5MWY1ZDYxMzVhMTgwMGZiZDUwMmNiMDI0ODMifSwic2lnbmF0dXJlcyI6W3sic2lnbmF0dXJlIjoiTUVVQ0lRREJFVXViWkJlaE9XaCt3ZkNDeWlVSGFLb3A1TzFuYnhiTXp1bzU4NjQwRWdJZ1NTOUc4WFV1Q1NOWTNzcWVVOXdoaEVFM3BDQUNxMlY3amRmb3JianFXd3M9IiwidmVyaWZpZXIiOiJMUzB0TFMxQ1JVZEpUaUJEUlZKVVNVWkpRMEZVUlMwdExTMHRDazFKU1VoTGVrTkRRbkpIWjBGM1NVSkJaMGxWUVN0MWN6bFBMMVpEVURSbmNHWmFlVmxGZWpodU9DdGFUamhCZDBObldVbExiMXBKZW1vd1JVRjNUWGNLVG5wRlZrMUNUVWRCTVZWRlEyaE5UV015Ykc1ak0xSjJZMjFWZFZwSFZqSk5ValIzU0VGWlJGWlJVVVJGZUZaNllWZGtlbVJIT1hsYVV6RndZbTVTYkFwamJURnNXa2RzYUdSSFZYZElhR05PVFdwWmVFMXFTWGROVkVWM1RWUkpNVmRvWTA1TmFsbDRUV3BKZDAxVVJYaE5WRWt4VjJwQlFVMUdhM2RGZDFsSUNrdHZXa2w2YWpCRFFWRlpTVXR2V2tsNmFqQkVRVkZqUkZGblFVVkZTMFJJTkdKSFJUZE9kVEZQYkhGc1JDdEdlbTFTUzFvd1NVa3hZVU5zUWtWdmJXNEtjMWR0VlRKQlJXTmFiM0F6VUc5bldFUmxkaTlRYVdWMVZEZDJkSE5sVnpGRGRrSm5VMmRSYUZweUswaDViakpwWldGUFEwSmtRWGRuWjFoTlRVRTBSd3BCTVZWa1JIZEZRaTkzVVVWQmQwbElaMFJCVkVKblRsWklVMVZGUkVSQlMwSm5aM0pDWjBWR1FsRmpSRUY2UVdaQ1owNVdTRk5OUlVkRVFWZG5RbFJtQ2pBcmJsQldhVkZTYkhadGJ6SlBhMjlXWVV4SFRHaG9hMUI2UWpaQ1owNVdTRkpGUWtGbU9FVmpSRUoxYUcxNGIyUklVbmRqZW05MlRESmtjR1JIYURFS1dXazFhbUl5TUhaYU1td3dZMjFXYWxwWGJIZGtRemx1WVZoU2VWcFhUbXhoV0VJd1RIazFibUZZVW05a1YwbDJaREk1ZVdFeVduTmlNMlI2VEROT05RcGliVTExWlZjeGMxRkhWVEJaZWxac1dWUldhbGxxYUd4TmVrSnRXbFJqTWs1RVZUQk5ha0UwVG0xV2FFNTZVbXRaYWxacldrUmplbGt5VlRKWk1sVjNDazlSV1V0TGQxbENRa0ZIUkhaNlFVSkJVVkZ5WVVoU01HTklUVFpNZVRrd1lqSjBiR0pwTldoWk0xSndZakkxZWt4dFpIQmtSMmd4V1c1V2VscFlTbW9LWWpJMU1GcFhOVEJNYlU1MllsUkJVMEpuYjNKQ1owVkZRVmxQTDAxQlJVTkNRVkozWkZoT2IwMUVXVWREYVhOSFFWRlJRbWMzT0hkQlVVMUZTMGRSZVFwWlZFazBUVVJSTlZwVVJtcE5SRUY2VFRKWmVWbDZXVE5aVjAwd1RVUlpNazVIVW1wYWJVcHNUa2RSZWxsdFJUUmFSR2QzU0ZGWlMwdDNXVUpDUVVkRUNuWjZRVUpDUVZGUVVqSnNNRlZ0Vm1wYVYyeDNaRU5DVkdWWE5XcE5RMDFIUTJselIwRlJVVUpuTnpoM1FWRlZSVVpWUm14a1IyaHNZMmt3ZVU1VVVYWUtVVmRXTUdGSFZubE1WRWt4VGtSQlpFSm5iM0pDWjBWRlFWbFBMMDFCUlVkQ1FUbDVXbGRhZWt3eWFHeFpWMUo2VERJeGFHRlhOSGRQZDFsTFMzZFpRZ3BDUVVkRWRucEJRa05CVVhSRVEzUnZaRWhTZDJONmIzWk1NMUoyWVRKV2RVeHRSbXBrUjJ4MlltNU5kVm95YkRCaFNGWnBaRmhPYkdOdFRuWmlibEpzQ21KdVVYVlpNamwwVFVoM1IwTnBjMGRCVVZGQ1p6YzRkMEZSYTBWaVozaHpZVWhTTUdOSVRUWk1lVGx1WVZoU2IyUlhTWFZaTWpsMFRESmtjR1JJU213S1dUSldjR05JVVhaYU1td3dZMjFXYWxwWGJIZGtRemgxV2pKc01HRklWbWxNTTJSMlkyMTBiV0pIT1ROamVUbDZaVmMxYWt4dWJIUmlSVUpzVGtkTk1RcGFWMFV4V1RKSk5GcFVUWGRhYlZVelRtcFJNVTVFU1hkUFJGcHNXVlJqTUZwSFNURmFSMUV6VFRKT2JFNXRUbXhOUkdkSFEybHpSMEZSVVVKbk56aDNDa0ZSYjBWTFozZHZXbFJTYWs1WFZtaE9WMDVwVDBkVmVrMUhXbXhPZWxrd1RsUlJlVTFFWnpKYVYwVXpUa2RTYVU1WFVtdE9lazVxV2xSYWFscFVRV1FLUW1kdmNrSm5SVVZCV1U4dlRVRkZURUpCT0UxRVYyUndaRWRvTVZscE1XOWlNMDR3V2xkUmQwOUJXVXRMZDFsQ1FrRkhSSFo2UVVKRVFWRnhSRU5vYndwa1NGSjNZM3B2ZGt3eVpIQmtSMmd4V1drMWFtSXlNSFpSVjFZd1lVZFdlVXhVU1RGT1F6bENXbGhTYjFwWVNYUk5hbFV3VFVSblIwTnBjMGRCVVZGQ0NtYzNPSGRCVVRCRlMyZDNiMXBFU21oTmFtZDNUa1JzYkUxWFRYZE5SRTE2V21wS2FrNXFaR2haZWxGM1RtcFpNRnBIVG0xWmJWVXdXa1JPYVZsVWFHc0tUMFJCWmtKbmIzSkNaMFZGUVZsUEwwMUJSVTlDUWtWTlJETktiRnB1VFhaaFIxWm9Xa2hOZG1KWFJuQmlha0ZoUW1kdmNrSm5SVVZCV1U4dlRVRkZVQXBDUVhkTlEycEZlazVxUlhwTmFsVXlUV3BOZDB4UldVdExkMWxDUWtGSFJIWjZRVUpGUVZGbVJFSXhiMlJJVW5kamVtOTJUREprY0dSSGFERlphVFZxQ21JeU1IWlJWMVl3WVVkV2VVeFVTVEZPUkVGWlFtZHZja0puUlVWQldVOHZUVUZGVWtKQmIwMURSRmt6VGtSck1FNXFZM2hOUjJ0SFEybHpSMEZSVVVJS1p6YzRkMEZTU1VWWGQzaGFZVWhTTUdOSVRUWk1lVGx1WVZoU2IyUlhTWFZaTWpsMFREQkdiR1JIYUd4amFUQjVUbFJSZGxGWFZqQmhSMVo1VEZSSk1RcE9RemgxV2pKc01HRklWbWxNTTJSMlkyMTBiV0pIT1ROamVUbHVZVmhTZVZwWFRteGhXRUl3VEc1c2RHSkZRbmxhVjFwNlRESm9iRmxYVW5wTU1qRm9DbUZYTkhkUFFWbExTM2RaUWtKQlIwUjJla0ZDUlhkUmNVUkRhR3ROYlVWNVQwUkJNRTlYVlhoWmVrRjNUWHBPYlUxdFRUSk9Na1pxVGtSQk1rNXFVbXNLV1RKYWFWcFVVbXROTWtwb1QwZFJORTFDVVVkRGFYTkhRVkZSUW1jM09IZEJVbEZGUW1kM1JXTklWbnBoUkVKalFtZHZja0puUlVWQldVOHZUVUZGVmdwQ1JUUk5WRWRvTUdSSVFucFBhVGgyV2pKc01HRklWbWxNYlU1MllsTTVRbHBZVW05YVdFbDBUV3BWTUV3d1JteGtSMmhzWTJrd2VVNVVVWFpaVjA0d0NtRlhPWFZqZVRsNVpGYzFla3g2VlhkT2FrVXlUbFJCTUU5RVRUSk1Na1l3WkVkV2RHTklVbnBNZWtWM1JtZFpTMHQzV1VKQ1FVZEVkbnBCUWtablVVa0tSRUZhZDJSWFNuTmhWMDEzVldkWlMwdDNXVUpDUVVkRWRucEJRa2RCVWtWRVJVcDVXbGhDZGs5clJteGtSMmhzWTJrd2VVNVVVa0ZPYW1Nd1QxUlJNZ3BPZWtWMlVWZFdNR0ZIVm5sTVZFa3hUa1ZCZUUxNldYaE5la2t4VG1wSmVrOXVTbXhhYW5CNVdsZGFla3d5YUd4WlYxSjZUREl4YUdGWE5IZG5XVzlIQ2tOcGMwZEJVVkZDTVc1clEwSkJTVVZtUVZJMlFVaG5RV1JuUkdSUVZFSnhlSE5qVWsxdFRWcElhSGxhV25walEyOXJjR1YxVGpRNGNtWXJTR2x1UzBFS1RIbHVkV3BuUVVGQllVdFVTRkpJWkVGQlFVVkJkMEpJVFVWVlEwbFJRM0pZU1c1WlRuTjVTbXhFYzNacU1WZHlaSGxxTmxSV1UwTkthbGM1WjFkTFdncFBVRE01UldKMk4xaFJTV2RKY2poUWNWRlJaVFZUZUV4WWJYUlRVRzgzY3pnMlZrUXhaVUZvYzNaUGFWYzRZVk16TVd4VE0yZHZkME5uV1VsTGIxcEpDbnBxTUVWQmQwMUVZVUZCZDFwUlNYZFBLMUJIVHpOUFlVcFZaV1EwYUVGRFpFSmxZMDk0TVdKMVJERjZOVVJUYVhGb1IwWkNjR3cwUlRSSkwwWlFTbXNLVjNCblIzTTFNRVpQU1cxSVJrNXBWMEZxUlVGNFdFUkVhM2xKTjFkeGNIWkJUMUJ1YlRKQ00zTjNUME4xT1ZveVJHbHhhMHBuYTBoTlJuVlllbkJ1VUFwc2J5czBUR2M1UW0xVFVVOTNOeTlMVDJVNVFRb3RMUzB0TFVWT1JDQkRSVkpVU1VaSlEwRlVSUzB0TFMwdENnPT0ifV19fQ=="
+            "canonicalizedBody": "eyJhcGlWZXJzaW9uIjoiMC4wLjEiLCJraW5kIjoiZHNzZSIsInNwZWMiOnsiZW52ZWxvcGVIYXNoIjp7ImFsZ29yaXRobSI6InNoYTI1NiIsInZhbHVlIjoiOWUyOWM4MmZiZDE1NDYzNzUyNjBhMjg2MDZlOTJjOThmMTU5MWQ5NDI4ZTQwNzhiNGEwN2U4YTg4OTgwY2I1MiJ9LCJwYXlsb2FkSGFzaCI6eyJhbGdvcml0aG0iOiJzaGEyNTYiLCJ2YWx1ZSI6ImFhMDJlN2VjMzdjNDhkNmMwNmUyMTUzZTcwMjZiMTg2YzQ2NjVkMjM3NDUyNDg0MDM2M2YxOTk5ZDFhMTAzOGEifSwic2lnbmF0dXJlcyI6W3sic2lnbmF0dXJlIjoiTUVVQ0lRQ1hvL0Z4bEtGRGZuMFlaVDlXbFU0ME82T2Y2ZXh5K0ZRY1lkUzFoT1hsaEFJZ0hGRkxpc2xOam92aWJxNlYwRmJqS0lWeU1UZ3JDUWE4RWJPME8veW1uem89IiwidmVyaWZpZXIiOiJMUzB0TFMxQ1JVZEpUaUJEUlZKVVNVWkpRMEZVUlMwdExTMHRDazFKU1VoTmVrTkRRbkp0WjBGM1NVSkJaMGxWVURSU04zbHBVa2RaY2xadGRHOXdNM1ZGYVM4eFozRkpOMjFGZDBObldVbExiMXBKZW1vd1JVRjNUWGNLVG5wRlZrMUNUVWRCTVZWRlEyaE5UV015Ykc1ak0xSjJZMjFWZFZwSFZqSk5ValIzU0VGWlJGWlJVVVJGZUZaNllWZGtlbVJIT1hsYVV6RndZbTVTYkFwamJURnNXa2RzYUdSSFZYZElhR05PVFdwWmVFMXFTWGhOUkdzd1QwUkJlbGRvWTA1TmFsbDRUV3BKZUUxRWF6RlBSRUY2VjJwQlFVMUdhM2RGZDFsSUNrdHZXa2w2YWpCRFFWRlpTVXR2V2tsNmFqQkVRVkZqUkZGblFVVnhValZHTW0xb1psUkNkMjl0V1ZsNkwydFdia2x0YlZObVowNUxia2hWTTFvM09YWUthRGN3YjJ0RWF6ZHpXVW8xVm5ZeVFUVkxhbk5YYkZGUWVXNVBhbmxOU21kNFVtaGFUemxYTUdJMFNuTXdPVFowT0hGUFEwSmtaM2RuWjFoVlRVRTBSd3BCTVZWa1JIZEZRaTkzVVVWQmQwbElaMFJCVkVKblRsWklVMVZGUkVSQlMwSm5aM0pDWjBWR1FsRmpSRUY2UVdaQ1owNVdTRk5OUlVkRVFWZG5RbFJtQ2pBcmJsQldhVkZTYkhadGJ6SlBhMjlXWVV4SFRHaG9hMUI2UWpaQ1owNVdTRkpGUWtGbU9FVmpSRUoxYUcxNGIyUklVbmRqZW05MlRESmtjR1JIYURFS1dXazFhbUl5TUhaYU1td3dZMjFXYWxwWGJIZGtRemx1WVZoU2VWcFhUbXhoV0VJd1RIazFibUZZVW05a1YwbDJaREk1ZVdFeVduTmlNMlI2VEROT05RcGliVTExWlZjeGMxRkhWVEJaZWxac1dWUldhbGxxYUd4TmVrSnRXbFJqTWs1RVZUQk5ha0UwVG0xV2FFNTZVbXRaYWxacldrUmplbGt5VlRKWk1sVjNDazlSV1V0TGQxbENRa0ZIUkhaNlFVSkJVVkZ5WVVoU01HTklUVFpNZVRrd1lqSjBiR0pwTldoWk0xSndZakkxZWt4dFpIQmtSMmd4V1c1V2VscFlTbW9LWWpJMU1GcFhOVEJNYlU1MllsUkJWMEpuYjNKQ1owVkZRVmxQTDAxQlJVTkNRV2g2V1RKb2JGcElWbk5hVkVFeVFtZHZja0puUlVWQldVOHZUVUZGUkFwQ1EyaHJUVzFGZVU5RVFUQlBWMVY0V1hwQmQwMTZUbTFOYlUweVRqSkdhazVFUVRKT2FsSnJXVEphYVZwVVVtdE5Na3BvVDBkUk5FMUNNRWREYVhOSENrRlJVVUpuTnpoM1FWRlJSVVF3WkhCa1JrcHNXVEpXY0dOSVVXZFZNMngxV1hwQmFrSm5iM0pDWjBWRlFWbFBMMDFCUlVaQ1FsWkNXbGhTYjFwWVNYUUtUV3BWTUV3d1JteGtSMmhzWTJrd2VVNVVVWGRJVVZsTFMzZFpRa0pCUjBSMmVrRkNRbWRSVUdOdFZtMWplVGx2V2xkR2EyTjVPWFJaVjJ4MVRVUnpSd3BEYVhOSFFWRlJRbWMzT0hkQlVXZEZURkYzY21GSVVqQmpTRTAyVEhrNU1HSXlkR3hpYVRWb1dUTlNjR0l5TlhwTWJXUndaRWRvTVZsdVZucGFXRXBxQ21JeU5UQmFWelV3VEcxT2RtSlVRamhDWjI5eVFtZEZSVUZaVHk5TlFVVktRa2MwVFdKSGFEQmtTRUo2VDJrNGRsb3liREJoU0ZacFRHMU9kbUpUT1c0S1lWaFNlVnBYVG14aFdFSXdUREprY0dSSVNteFpNbFp3WTBoUmRreHRaSEJrUjJneFdXazVNMkl6U25KYWJYaDJaRE5OZG1NemJIVlplVFUxWWxkNFFRcGFWRkpxVGxkV2FFNVhUbWxQUjFWNlRVZGFiRTU2V1RCT1ZGRjVUVVJuTWxwWFJUTk9SMUpwVGxkU2EwNTZUbXBhVkZwcVdsUkJORUpuYjNKQ1owVkZDa0ZaVHk5TlFVVkxRa052VFV0SFZUQlplbFpzV1ZSV2FsbHFhR3hOZWtKdFdsUmpNazVFVlRCTmFrRTBUbTFXYUU1NlVtdFphbFpyV2tSamVsa3lWVElLV1RKVmQwaFJXVXRMZDFsQ1FrRkhSSFo2UVVKRGQxRlFSRUV4Ym1GWVVtOWtWMGwwWVVjNWVtUkhWbXROUkdkSFEybHpSMEZSVVVKbk56aDNRVkYzUlFwTFozZHZZVWhTTUdOSVRUWk1lVGx1WVZoU2IyUlhTWFZaTWpsMFREQkdiR1JIYUd4amFUQjVUbFJSZGxGWFZqQmhSMVo1VEZSSk1VNUVRVFJDWjI5eUNrSm5SVVZCV1U4dlRVRkZUa0pEYjAxTFIxRjVXVlJKTkUxRVVUVmFWRVpxVFVSQmVrMHlXWGxaZWxreldWZE5NRTFFV1RKT1IxSnFXbTFLYkU1SFVYb0tXVzFGTkZwRVozZElkMWxMUzNkWlFrSkJSMFIyZWtGQ1JHZFJVa1JCT1hsYVYxcDZUREpvYkZsWFVucE1NakZvWVZjMGQwZG5XVXRMZDFsQ1FrRkhSQXAyZWtGQ1JIZFJUVVJCYjNoTmVsbDRUWHBKTVU1cVNYcE5RekJIUTJselIwRlJVVUpuTnpoM1FWSkJSVWgzZDJSaFNGSXdZMGhOTmt4NU9XNWhXRkp2Q21SWFNYVlpNamwwVERCR2JHUkhhR3hqYVRCNVRsUlJkMGRCV1V0TGQxbENRa0ZIUkhaNlFVSkZVVkZMUkVGbk1rNTZVVFZPUkZrelRWUkNjRUpuYjNJS1FtZEZSVUZaVHk5TlFVVlRRa1p6VFZkWGFEQmtTRUo2VDJrNGRsb3liREJoU0ZacFRHMU9kbUpUT1VKYVdGSnZXbGhKZEUxcVZUQk1NRVpzWkVkb2JBcGphVEI1VGxSUmRreHRaSEJrUjJneFdXazVNMkl6U25KYWJYaDJaRE5OZGxveWJEQmpiVlpxV2xkc2QyUkROVFZpVjNoQlkyMVdiV041T1c5YVYwWnJDbU41T1hSWlYyeDFUVVJuUjBOcGMwZEJVVkZDWnpjNGQwRlNUVVZMWjNkdldrUkthRTFxWjNkT1JHeHNUVmROZDAxRVRYcGFha3BxVG1wa2FGbDZVWGNLVG1wWk1GcEhUbTFaYlZVd1drUk9hVmxVYUd0UFJFRlpRbWR2Y2tKblJVVkJXVTh2VFVGRlZVSkJiMDFEU0U1cVlVZFdhMlJYZUd4TlJuZEhRMmx6UndwQlVWRkNaemM0ZDBGU1ZVVlVaM2hOWVVoU01HTklUVFpNZVRsdVlWaFNiMlJYU1hWWk1qbDBUREJHYkdSSGFHeGphVEI1VGxSUmRsRlhWakJoUjFaNUNreFVTVEZPUXpsb1dUTlNjR0l5TlhwTU0wb3hZbTVOZGs1VVFUTk9lazB3VFdwVk5VOUVVWFpaV0ZJd1dsY3hkMlJJVFhaTlZFRlhRbWR2Y2tKblJVVUtRVmxQTDAxQlJWZENRV2ROUW01Q01WbHRlSEJaZWtKVFFtZHZja0puUlVWQldVOHZUVUZGV1VKRlVVMVJia3BzWTBjNE5sRlhWakJoUjFaNVRGUkpNUXBPUlVFeVRucFJOVTVFV1ROTlV6bENXbGhTYjFwWVNYUk5hbFV3VVVSRmVrNXFSWHBOYWxVeVRXcE5ObU50Vm0xUGJrcHNXbTVOZG1GSFZtaGFTRTEyQ21KWFJuQmlha05DYVdkWlMwdDNXVUpDUVVoWFpWRkpSVUZuVWpoQ1NHOUJaVUZDTWtGT01EbE5SM0pIZUhoRmVWbDRhMlZJU214dVRuZExhVk5zTmpRS00ycDVkQzgwWlV0amIwRjJTMlUyVDBGQlFVSnZjR2RCVVRKRlFVRkJVVVJCUldOM1VsRkphRUZKTldKTGMyeHpiWE5IUkhONVFUQm5iMnB2VVROVlZ3cHdXbUpuVVVvdmFVNTJaMjFGUXpaa1lrVXpZMEZwUW5WNFRFZzBXa1ZVV2tsTVNqUXhPVzQzT0UxRVRFZzNlakpYVnl0S0t6QlZlRUpZWlRCalZWY3dDbmRxUVV0Q1oyZHhhR3RxVDFCUlVVUkJkMDV2UVVSQ2JFRnFSVUY2UlN0blFVUldZbGxSYW5GVlIyaEJTbkpyZFRCdk1VOVBaMjF2TmtoS09GUjZaVVlLTkhJclR6UmxhR3cyVFhwdmJFNHZXR3hJTTJrd1ZVNHlUMkoyWWtGcVFreElSVkZwWVM5Q1ZVaElkMHhMVUc5ak9VVlJXV1JDVldWWlUwWXZZWFJRWkFwUWFWZzRlSFpvVTBkUU5tNVdWR1JoYWxoU2JEaEVibTlKTm00eU5UbEpQUW90TFMwdExVVk9SQ0JEUlZKVVNVWkpRMEZVUlMwdExTMHRDZz09In1dfX0="
           }
         ],
         "timestampVerificationData": {
           "rfc3161Timestamps": [
             {
-              "signedTimestamp": "MIICyzADAgEAMIICwgYJKoZIhvcNAQcCoIICszCCAq8CAQMxDTALBglghkgBZQMEAgEwgbgGCyqGSIb3DQEJEAEEoIGoBIGlMIGiAgEBBgkrBgEEAYO/MAIwMTANBglghkgBZQMEAgEFAAQgB2fviouwafnVtmsxpQe3fNe51y5aXUmZ+6iqp8hsjKYCFQDqwjn0D0qzdavC4438Y04T4SlItxgPMjAyNjEyMjAxMTAxMjVaMAMCAQGgMqQwMC4xFTATBgNVBAoTDHNpZ3N0b3JlLmRldjEVMBMGA1UEAxMMc2lnc3RvcmUtdHNhoAAxggHcMIIB2AIBATBRMDkxFTATBgNVBAoTDHNpZ3N0b3JlLmRldjEgMB4GA1UEAxMXc2lnc3RvcmUtdHNhLXNlbGZzaWduZWQCFDoTVC8MkGHuvMFDL8uKjosqI4sMMAsGCWCGSAFlAwQCAaCB/DAaBgkqhkiG9w0BCQMxDQYLKoZIhvcNAQkQAQQwHAYJKoZIhvcNAQkFMQ8XDTI2MTIyMDExMDEyNVowLwYJKoZIhvcNAQkEMSIEICzElRWu+25WvZG82Dp9odI9lqBxjHiT+SOR7uqzeF3PMIGOBgsqhkiG9w0BCRACLzF/MH0wezB5BCCF+Se8B6tiysO0Q1bBDvyBssaIP9p6uebYcNnROs0FtzBVMD2kOzA5MRUwEwYDVQQKEwxzaWdzdG9yZS5kZXYxIDAeBgNVBAMTF3NpZ3N0b3JlLXRzYS1zZWxmc2lnbmVkAhQ6E1QvDJBh7rzBQy/Lio6LKiOLDDAKBggqhkjOPQQDAgRoMGYCMQDYqfkEkc3flZ2l9twGVxJ79T7jLaHNppn+ty5O9wIxoh1a524q1z9Jwq4A8qNPNHICMQD6CTTwilNmxS3LpRWlVTo+rBAptOncESStfadQHwUIOYfkjmTsOnMDN5jY8rPh1k4="
+              "signedTimestamp": "MIICyzADAgEAMIICwgYJKoZIhvcNAQcCoIICszCCAq8CAQMxDTALBglghkgBZQMEAgEwgbgGCyqGSIb3DQEJEAEEoIGoBIGlMIGiAgEBBgkrBgEEAYO/MAIwMTANBglghkgBZQMEAgEFAAQgpwHVa7hu5/x4QF5z3ZfiqMV7ErMj3zAPNneVkr0YKv8CFQDLJho1Rg2irZxnUuM1d8T7UJuwdxgPMjAyNjEyMjEwOTQ4MDNaMAMCAQGgMqQwMC4xFTATBgNVBAoTDHNpZ3N0b3JlLmRldjEVMBMGA1UEAxMMc2lnc3RvcmUtdHNhoAAxggHcMIIB2AIBATBRMDkxFTATBgNVBAoTDHNpZ3N0b3JlLmRldjEgMB4GA1UEAxMXc2lnc3RvcmUtdHNhLXNlbGZzaWduZWQCFDoTVC8MkGHuvMFDL8uKjosqI4sMMAsGCWCGSAFlAwQCAaCB/DAaBgkqhkiG9w0BCQMxDQYLKoZIhvcNAQkQAQQwHAYJKoZIhvcNAQkFMQ8XDTI2MTIyMTA5NDgwM1owLwYJKoZIhvcNAQkEMSIEIN1Buw5ZFvwlBnYFELyNKxqW/j5T45CsALBHwF+eOuqeMIGOBgsqhkiG9w0BCRACLzF/MH0wezB5BCCF+Se8B6tiysO0Q1bBDvyBssaIP9p6uebYcNnROs0FtzBVMD2kOzA5MRUwEwYDVQQKEwxzaWdzdG9yZS5kZXYxIDAeBgNVBAMTF3NpZ3N0b3JlLXRzYS1zZWxmc2lnbmVkAhQ6E1QvDJBh7rzBQy/Lio6LKiOLDDAKBggqhkjOPQQDAgRoMGYCMQC3QNByY4WLPbPGb+P9orm3XNOfLwEW3WkHMM6Bk4rTAIxoNRF++3FrrxTjbR+0eqoCMQCLZZhRYu8GR7T7sZgW03nYWILTeyXzzXZNJ/5/zNebwoxaRutUFVWHK2bMW8JPcrg="
             }
           ]
         }
       },
       "dsseEnvelope": {
-        "payload": "eyJfdHlwZSI6Imh0dHBzOi8vaW4tdG90by5pby9TdGF0ZW1lbnQvdjEiLCJwcmVkaWNhdGUiOnsiY29udHJpYnV0b3JVc2VySWQiOjY3NDk0NjcxLCJnZW5lcmF0ZWRBdCI6IjIwMjYtMTItMjBUMTE6MDA6NDYuNjg0WiIsImhlYWRTZXEiOjEsImluZGV4U2hhMjU2IjoiNzk0NWI0ZWJiNzhmNDNiNDdmZTNlMjA5M2Y2Zjc4YzIxNzhiYjIxYTEyZDZhYjNmZjEzNDNjMmUzZjlkMjM4ZSIsIm1hbmlmZXN0U2hhMjU2IjoiYmM3ZDAzMWNhOTA0NjFiZDg3MDFlMzNhMjIxYjM3ZmFiNWE0OTg2NjVlNjkwYTA0M2EzM2M3Mjk1YzNlMmNkZiIsInByZXZIZWFkRGlnZXN0IjpudWxsLCJyZWNvcmRDb3VudCI6NjIsInJlY29yZHNNZXJrbGVSb290IjoiMGQyYzEwMWU2MDY5YTk4MjgyYjM2MDljOTU4ZDg4ZGU2ZTU5MTNkYTRlNDI5OTRkNzk4NTU4Y2QxYWRkZjY3NSIsInRvbWJzdG9uZXNTaGEyNTYiOiI0ZjUzY2RhMThjMmJhYTBjMDM1NGJiNWY5YTNlY2JlNWVkMTJhYjRkOGUxMWJhODczYzJmMTExNjEyMDJiOTQ1In0sInByZWRpY2F0ZVR5cGUiOiJodHRwczovL2dpdHJlY2VpcHQuZGV2L3NjaGVtYXMvbGVkZ2VyLWhlYWQvdjAuMSIsInN1YmplY3QiOlt7ImRpZ2VzdCI6eyJzaGEyNTYiOiIwZDJjMTAxZTYwNjlhOTgyODJiMzYwOWM5NThkODhkZTZlNTkxM2RhNGU0Mjk5NGQ3OTg1NThjZDFhZGRmNjc1In0sIm5hbWUiOiJnaXRyZWNlaXB0OmxlZGdlcjo2NzQ5NDY3MSJ9XX0=",
+        "payload": "eyJfdHlwZSI6Imh0dHBzOi8vaW4tdG90by5pby9TdGF0ZW1lbnQvdjEiLCJwcmVkaWNhdGUiOnsiY29udHJpYnV0b3JVc2VySWQiOjY3NDk0NjcxLCJnZW5lcmF0ZWRBdCI6IjIwMjYtMTItMjFUMDk6NDc6NDEuNDUzWiIsImhlYWRTZXEiOjIsImluZGV4U2hhMjU2IjoiODczMjE4MjA3OGRmNGRlMjJkNDQzNGEzYWZjNjNkYjU3NmIwNGQ1ZjY2MzhjYTQxNGNiOTg4NTM0NmYzOGU3NSIsIm1hbmlmZXN0U2hhMjU2IjoiMjE2Njc5YjIyOGRmOTkzOGQwNzA2ZTg5NzAxNDIyNDUzMDQwYzk0NGViYmEwNGZlMDA3OTdiNTMwNGFlNzU5MyIsInByZXZIZWFkRGlnZXN0IjoiZTQ5MmU0ZDllNGQzOTM4NzY1Y2M5MTllYzZiM2M3Mzc0NTU5OTUxOGM3Yzc0ZTRiYmI0OWE1MDdmMjNmZTE0NSIsInJlY29yZENvdW50Ijo2OSwicmVjb3Jkc01lcmtsZVJvb3QiOiI3ZDk4NmIyMjMzNTI5NTNhYjFlMmY4ZTNkNWNiZWIyOWQzMTI1MDNmODYzM2VjMTQ4YWE2ZjRhOGQ3YmI2YzAyIiwidG9tYnN0b25lc1NoYTI1NiI6IjRmNTNjZGExOGMyYmFhMGMwMzU0YmI1ZjlhM2VjYmU1ZWQxMmFiNGQ4ZTExYmE4NzNjMmYxMTE2MTIwMmI5NDUifSwicHJlZGljYXRlVHlwZSI6Imh0dHBzOi8vZ2l0cmVjZWlwdC5kZXYvc2NoZW1hcy9sZWRnZXItaGVhZC92MC4xIiwic3ViamVjdCI6W3siZGlnZXN0Ijp7InNoYTI1NiI6IjdkOTg2YjIyMzM1Mjk1M2FiMWUyZjhlM2Q1Y2JlYjI5ZDMxMjUwM2Y4NjMzZWMxNDhhYTZmNGE4ZDdiYjZjMDIifSwibmFtZSI6ImdpdHJlY2VpcHQ6bGVkZ2VyOjY3NDk0NjcxIn1dfQ==",
         "payloadType": "application/vnd.in-toto+json",
         "signatures": [
           {
-            "sig": "MEUCIQDBEUubZBehOWh+wfCCyiUHaKop5O1nbxbMzuo58640EgIgSS9G8XUuCSNY3sqeU9whhEE3pCACq2V7jdforbjqWws="
+            "sig": "MEUCIQCXo/FxlKFDfn0YZT9WlU40O6Of6exy+FQcYdS1hOXlhAIgHFFLislNjovibq6V0FbjKIVyMTgrCQa8EbO0O/ymnzo="
           }
         ]
       }
@@ -79,7 +79,7 @@
   },
   "manifest": {
     "schema": "https://gitreceipt.dev/manifest/v0.1",
-    "generatedAt": "2026-12-20T11:00:46.684Z",
+    "generatedAt": "2026-12-21T09:47:41.453Z",
     "attestationMode": "p1-attested",
     "contributor": {
       "userId": 67494671,
@@ -89,16 +89,16 @@
       "backfillCompleted": true,
       "backfillCursorYear": null,
       "backfillProgress": {
-        "discovered": 77,
-        "processed": 62
+        "discovered": 69,
+        "processed": 69
       },
-      "lastIncrementalCursor": "2026-12-20T11:00:46.684Z",
-      "lastHeartbeatAt": "2026-12-20T11:00:46.684Z",
-      "lastProbeAt": null
+      "lastIncrementalCursor": "2026-12-21T09:47:41.453Z",
+      "lastHeartbeatAt": "2026-12-21T09:47:41.453Z",
+      "lastProbeAt": "2026-12-21T09:47:41.453Z"
     },
     "stats": {
-      "totalExternalMergedPRs": 62,
-      "attestedMergedPRs": 62,
+      "totalExternalMergedPRs": 69,
+      "attestedMergedPRs": 69,
       "retainedUnverifiedCount": 0,
       "uniqueExternalRepos": 10,
       "anchoredRecords": 0,
@@ -116,8 +116,8 @@
       "blacklistedRepoIds": [],
       "showStats": false,
       "shownCount": 13,
-      "collectedCount": 62,
-      "attestedCount": 62
+      "collectedCount": 69,
+      "attestedCount": 69
     },
     "policyVersion": "2026.12"
   },
@@ -1548,6 +1548,31 @@
       "recordPath": "ledger/records/PR_kwDOVu2ZIM8AAAABYb2iIA.json"
     },
     {
+      "recordId": "PR_kwDOVu2ZIM8AAAABYb91KQ",
+      "repoFullName": "Aetherfield/hb-cli",
+      "repoId": 1458411808,
+      "repoCreatedAt": "2026-11-15T03:36:44Z",
+      "isFork": false,
+      "starsAtCapture": 2,
+      "primaryLanguage": "Go",
+      "prNumber": 35,
+      "title": "Test the winget manifests on Windows, use schema 1.28",
+      "state": "MERGED",
+      "createdAt": "2026-12-20T10:55:58Z",
+      "mergedAt": "2026-12-20T11:11:21Z",
+      "additions": 67,
+      "deletions": 6,
+      "authorAssociation": "CONTRIBUTOR",
+      "selfMerged": true,
+      "attested": true,
+      "anchorStatus": "none",
+      "bitcoinBlockHeight": null,
+      "hasWebFlowReceipt": false,
+      "upstreamStatus": "alive",
+      "upstreamDetail": "ok",
+      "recordPath": "ledger/records/PR_kwDOVu2ZIM8AAAABYb91KQ.json"
+    },
+    {
       "recordId": "PR_kwDOVu2ZIM8AAAABYbKcoQ",
       "repoFullName": "Aetherfield/hb-cli",
       "repoId": 1458411808,
@@ -1596,6 +1621,156 @@
       "upstreamStatus": "alive",
       "upstreamDetail": "ok",
       "recordPath": "ledger/records/PR_kwDOVu2ZIM8AAAABYbfDxA.json"
+    },
+    {
+      "recordId": "PR_kwDOVu2ZIM8AAAABYcjunQ",
+      "repoFullName": "Aetherfield/hb-cli",
+      "repoId": 1458411808,
+      "repoCreatedAt": "2026-11-15T03:36:44Z",
+      "isFork": false,
+      "starsAtCapture": 2,
+      "primaryLanguage": "Go",
+      "prNumber": 36,
+      "title": "ldc: import several applications from a file",
+      "state": "MERGED",
+      "createdAt": "2026-12-20T12:06:22Z",
+      "mergedAt": "2026-12-20T12:10:07Z",
+      "additions": 404,
+      "deletions": 11,
+      "authorAssociation": "CONTRIBUTOR",
+      "selfMerged": true,
+      "attested": true,
+      "anchorStatus": "none",
+      "bitcoinBlockHeight": null,
+      "hasWebFlowReceipt": false,
+      "upstreamStatus": "alive",
+      "upstreamDetail": "ok",
+      "recordPath": "ledger/records/PR_kwDOVu2ZIM8AAAABYcjunQ.json"
+    },
+    {
+      "recordId": "PR_kwDOVu2ZIM8AAAABYcnO-w",
+      "repoFullName": "Aetherfield/hb-cli",
+      "repoId": 1458411808,
+      "repoCreatedAt": "2026-11-15T03:36:44Z",
+      "isFork": false,
+      "starsAtCapture": 2,
+      "primaryLanguage": "Go",
+      "prNumber": 37,
+      "title": "withdraw: say that both accounts are your own",
+      "state": "MERGED",
+      "createdAt": "2026-12-20T12:12:44Z",
+      "mergedAt": "2026-12-20T12:16:22Z",
+      "additions": 11,
+      "deletions": 10,
+      "authorAssociation": "CONTRIBUTOR",
+      "selfMerged": true,
+      "attested": true,
+      "anchorStatus": "none",
+      "bitcoinBlockHeight": null,
+      "hasWebFlowReceipt": false,
+      "upstreamStatus": "alive",
+      "upstreamDetail": "ok",
+      "recordPath": "ledger/records/PR_kwDOVu2ZIM8AAAABYcnO-w.json"
+    },
+    {
+      "recordId": "PR_kwDOVu2ZIM8AAAABYcr6Kg",
+      "repoFullName": "Aetherfield/hb-cli",
+      "repoId": 1458411808,
+      "repoCreatedAt": "2026-11-15T03:36:44Z",
+      "isFork": false,
+      "starsAtCapture": 2,
+      "primaryLanguage": "Go",
+      "prNumber": 38,
+      "title": "Prepare v0.2.5",
+      "state": "MERGED",
+      "createdAt": "2026-12-20T12:21:35Z",
+      "mergedAt": "2026-12-20T12:27:42Z",
+      "additions": 1,
+      "deletions": 1,
+      "authorAssociation": "CONTRIBUTOR",
+      "selfMerged": true,
+      "attested": true,
+      "anchorStatus": "none",
+      "bitcoinBlockHeight": null,
+      "hasWebFlowReceipt": false,
+      "upstreamStatus": "alive",
+      "upstreamDetail": "ok",
+      "recordPath": "ledger/records/PR_kwDOVu2ZIM8AAAABYcr6Kg.json"
+    },
+    {
+      "recordId": "PR_kwDOVu2ZIM8AAAABYd1EWQ",
+      "repoFullName": "Aetherfield/hb-cli",
+      "repoId": 1458411808,
+      "repoCreatedAt": "2026-11-15T03:36:44Z",
+      "isFork": false,
+      "starsAtCapture": 2,
+      "primaryLanguage": "Go",
+      "prNumber": 40,
+      "title": "mcp: fix what trying it in Claude Code turned up",
+      "state": "MERGED",
+      "createdAt": "2026-12-20T14:29:46Z",
+      "mergedAt": "2026-12-20T14:33:56Z",
+      "additions": 182,
+      "deletions": 60,
+      "authorAssociation": "CONTRIBUTOR",
+      "selfMerged": true,
+      "attested": true,
+      "anchorStatus": "none",
+      "bitcoinBlockHeight": null,
+      "hasWebFlowReceipt": false,
+      "upstreamStatus": "alive",
+      "upstreamDetail": "ok",
+      "recordPath": "ledger/records/PR_kwDOVu2ZIM8AAAABYd1EWQ.json"
+    },
+    {
+      "recordId": "PR_kwDOVu2ZIM8AAAABYd4BfQ",
+      "repoFullName": "Aetherfield/hb-cli",
+      "repoId": 1458411808,
+      "repoCreatedAt": "2026-11-15T03:36:44Z",
+      "isFork": false,
+      "starsAtCapture": 2,
+      "primaryLanguage": "Go",
+      "prNumber": 41,
+      "title": "Prepare v0.2.6",
+      "state": "MERGED",
+      "createdAt": "2026-12-20T14:34:44Z",
+      "mergedAt": "2026-12-20T14:40:09Z",
+      "additions": 1,
+      "deletions": 1,
+      "authorAssociation": "CONTRIBUTOR",
+      "selfMerged": true,
+      "attested": true,
+      "anchorStatus": "none",
+      "bitcoinBlockHeight": null,
+      "hasWebFlowReceipt": false,
+      "upstreamStatus": "alive",
+      "upstreamDetail": "ok",
+      "recordPath": "ledger/records/PR_kwDOVu2ZIM8AAAABYd4BfQ.json"
+    },
+    {
+      "recordId": "PR_kwDOVu2ZIM8AAAABYdH3pw",
+      "repoFullName": "Aetherfield/hb-cli",
+      "repoId": 1458411808,
+      "repoCreatedAt": "2026-11-15T03:36:44Z",
+      "isFork": false,
+      "starsAtCapture": 2,
+      "primaryLanguage": "Go",
+      "prNumber": 39,
+      "title": "Say whose rate the withdraw fee follows, and who paused a Zyese run",
+      "state": "MERGED",
+      "createdAt": "2026-12-20T13:12:18Z",
+      "mergedAt": "2026-12-20T13:16:12Z",
+      "additions": 129,
+      "deletions": 14,
+      "authorAssociation": "CONTRIBUTOR",
+      "selfMerged": true,
+      "attested": true,
+      "anchorStatus": "none",
+      "bitcoinBlockHeight": null,
+      "hasWebFlowReceipt": false,
+      "upstreamStatus": "alive",
+      "upstreamDetail": "ok",
+      "recordPath": "ledger/records/PR_kwDOVu2ZIM8AAAABYdH3pw.json"
     },
     {
       "recordId": "PR_kwDOWYiIws8AAAABYC-rTw",
@@ -1906,12 +2081,40 @@
         "leafDigest": "b5039dfc4bb599311f4758c9b8c4472d9219c0cf39379dc79e283555cb40823b"
       },
       {
+        "recordId": "PR_kwDOVu2ZIM8AAAABYb91KQ",
+        "leafDigest": "869e8b26de9cbc72087364e9d97b0acd8a531aa62c78203a0558c0d1da293abd"
+      },
+      {
         "recordId": "PR_kwDOVu2ZIM8AAAABYbKcoQ",
         "leafDigest": "4d6840136a74acafb91d2e4690b81abfcd275d4282090cc48a4a8fae4b66cdcc"
       },
       {
         "recordId": "PR_kwDOVu2ZIM8AAAABYbfDxA",
         "leafDigest": "4ef37bb8748f92accb78bf0a43d471f9ccc9d55a60a5b9faa54671c0e59d6974"
+      },
+      {
+        "recordId": "PR_kwDOVu2ZIM8AAAABYcjunQ",
+        "leafDigest": "6b400ebc674b9ee7da387bbc236ef03161af5cf1ede2068532fd2a1dc0c9ebaf"
+      },
+      {
+        "recordId": "PR_kwDOVu2ZIM8AAAABYcnO-w",
+        "leafDigest": "d94821b45b880db62d398db28a5d4b297b54f0075113f477d72385eed1dc7aca"
+      },
+      {
+        "recordId": "PR_kwDOVu2ZIM8AAAABYcr6Kg",
+        "leafDigest": "9c49c156225ba38efab84ccb944a82a759c1ebe55c29a4eb5c4baf6ec3cea4a9"
+      },
+      {
+        "recordId": "PR_kwDOVu2ZIM8AAAABYd1EWQ",
+        "leafDigest": "e9a9d499ac16c954324660090fcdd695f5b69a53c5d17fce49a9cada66b903b0"
+      },
+      {
+        "recordId": "PR_kwDOVu2ZIM8AAAABYd4BfQ",
+        "leafDigest": "20761a20c7992e518c3ae2f65c5739c02e199c72601de0744938d60281696c31"
+      },
+      {
+        "recordId": "PR_kwDOVu2ZIM8AAAABYdH3pw",
+        "leafDigest": "b6beb5eac3e879b8f61a013265bcc5729a8c60346e52e256623551abaddd5bb1"
       },
       {
         "recordId": "PR_kwDOWYiIws8AAAABYC-rTw",
@@ -6890,6 +7093,93 @@
     },
     {
       "schema": "https://gitreceipt.dev/envelope/v0.1",
+      "recordId": "PR_kwDOVu2ZIM8AAAABYb91KQ",
+      "revision": 1,
+      "canonicalization": "rfc8785",
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "github:pr:PR_kwDOVu2ZIM8AAAABYb91KQ",
+            "digest": {
+              "sha256": "622a9fbd08e37eb0fb8ed5fe1ad799ad056d8042c715c7a620fac591a8759f6e",
+              "sha384": "55c137d67e0f9207052f28b83dfc92b7dcaceb86115c7e0521b94351f322a91b51074f1486bd3130daeb25ed0332665a",
+              "sha3_256": "f4cf2d44287a601978f5ec45be9c4bdbc2425d562a85a026cd538113206b0021"
+            }
+          }
+        ],
+        "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+        "predicate": {
+          "capturedAt": "2026-12-21T09:47:41.453Z",
+          "captureMode": "incremental",
+          "collector": {
+            "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+            "workflowSha": "e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+            "apiOrigin": "https://api.github.com"
+          },
+          "contributor": {
+            "platform": "github",
+            "userId": 67494671,
+            "loginAtCapture": "Aether-254",
+            "accountType": "User"
+          },
+          "repository": {
+            "repoId": 1458411808,
+            "nodeId": "R_kgDOVu2ZIA",
+            "fullNameAtCapture": "Aetherfield/hb-cli",
+            "ownerId": 354842450,
+            "ownerType": "Organization",
+            "isExternal": true,
+            "isFork": false,
+            "createdAt": "2026-11-15T03:36:44Z",
+            "starsAtCapture": 2,
+            "primaryLanguage": "Go",
+            "licenseSpdx": "MIT"
+          },
+          "pullRequest": {
+            "nodeId": "PR_kwDOVu2ZIM8AAAABYb91KQ",
+            "number": 35,
+            "title": "Test the winget manifests on Windows, use schema 1.28",
+            "state": "MERGED",
+            "createdAt": "2026-12-20T10:55:58Z",
+            "mergedAt": "2026-12-20T11:11:21Z",
+            "closedAt": "2026-12-20T11:11:21Z",
+            "baseRefName": "main",
+            "headCommitSha": "807258e62f8da40b41e06dbf701736c092e24a09",
+            "mergeCommitSha": "a82303c70f5e5459c7f9a9524051b24246a1c7c6",
+            "gitObjects": {
+              "mergeCommitTreeSha": "097a56849733f0e3c2ec2bbfafb4c76569df9584",
+              "mergeCommitParentShas": [
+                "7617f945d5d9a9d289621471c0932a6d4cab3cf3"
+              ]
+            },
+            "mergedBy": {
+              "userId": 67494671,
+              "loginAtCapture": "Aether-254"
+            },
+            "authorAssociation": "CONTRIBUTOR",
+            "additions": 67,
+            "deletions": 6,
+            "changedFiles": 4,
+            "diffStatus": "hashed",
+            "diffSizeBytes": 4786
+          },
+          "privateArchive": null
+        }
+      },
+      "bundle": null,
+      "extraSignatures": [],
+      "temporalAnchors": [],
+      "latestObservation": {
+        "checkedAt": "2026-12-21T09:47:41.453Z",
+        "upstreamStatus": "alive",
+        "upstreamDetail": "ok",
+        "goneDetectedAt": null,
+        "lastKnownRepoFullName": "Aetherfield/hb-cli"
+      }
+    },
+    {
+      "schema": "https://gitreceipt.dev/envelope/v0.1",
       "recordId": "PR_kwDOVu2ZIM8AAAABYbKcoQ",
       "revision": 1,
       "canonicalization": "rfc8785",
@@ -7056,6 +7346,528 @@
       "temporalAnchors": [],
       "latestObservation": {
         "checkedAt": "2026-12-20T11:00:46.684Z",
+        "upstreamStatus": "alive",
+        "upstreamDetail": "ok",
+        "goneDetectedAt": null,
+        "lastKnownRepoFullName": "Aetherfield/hb-cli"
+      }
+    },
+    {
+      "schema": "https://gitreceipt.dev/envelope/v0.1",
+      "recordId": "PR_kwDOVu2ZIM8AAAABYcjunQ",
+      "revision": 1,
+      "canonicalization": "rfc8785",
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "github:pr:PR_kwDOVu2ZIM8AAAABYcjunQ",
+            "digest": {
+              "sha256": "d6695eb259a466e76ecabbd42bb2179748db04af6c5f1175eff2b5058a5f1247",
+              "sha384": "1412f09ac824b807c6c8c621e3ff460d8b39a89eeaff5ea0fb36ceed843504dc60578ef29363b3587fc8bcfa90ed9662",
+              "sha3_256": "53219c94a7ee7985fc0cea011117f23108375257aefaa5b808be77f7f86267ba"
+            }
+          }
+        ],
+        "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+        "predicate": {
+          "capturedAt": "2026-12-21T09:47:41.453Z",
+          "captureMode": "incremental",
+          "collector": {
+            "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+            "workflowSha": "e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+            "apiOrigin": "https://api.github.com"
+          },
+          "contributor": {
+            "platform": "github",
+            "userId": 67494671,
+            "loginAtCapture": "Aether-254",
+            "accountType": "User"
+          },
+          "repository": {
+            "repoId": 1458411808,
+            "nodeId": "R_kgDOVu2ZIA",
+            "fullNameAtCapture": "Aetherfield/hb-cli",
+            "ownerId": 354842450,
+            "ownerType": "Organization",
+            "isExternal": true,
+            "isFork": false,
+            "createdAt": "2026-11-15T03:36:44Z",
+            "starsAtCapture": 2,
+            "primaryLanguage": "Go",
+            "licenseSpdx": "MIT"
+          },
+          "pullRequest": {
+            "nodeId": "PR_kwDOVu2ZIM8AAAABYcjunQ",
+            "number": 36,
+            "title": "ldc: import several applications from a file",
+            "state": "MERGED",
+            "createdAt": "2026-12-20T12:06:22Z",
+            "mergedAt": "2026-12-20T12:10:07Z",
+            "closedAt": "2026-12-20T12:10:07Z",
+            "baseRefName": "main",
+            "headCommitSha": "88d5a01373889c0ea74a43185216bf93264c18a1",
+            "mergeCommitSha": "7a507292e5427720964e86785e7cc8d954d8db36",
+            "gitObjects": {
+              "mergeCommitTreeSha": "531e6595c587539834a9acd22c7ad4bbe1c9a70e",
+              "mergeCommitParentShas": [
+                "a82303c70f5e5459c7f9a9524051b24246a1c7c6"
+              ]
+            },
+            "mergedBy": {
+              "userId": 67494671,
+              "loginAtCapture": "Aether-254"
+            },
+            "authorAssociation": "CONTRIBUTOR",
+            "additions": 404,
+            "deletions": 11,
+            "changedFiles": 6,
+            "diffStatus": "hashed",
+            "diffSizeBytes": 20138
+          },
+          "privateArchive": null
+        }
+      },
+      "bundle": null,
+      "extraSignatures": [],
+      "temporalAnchors": [],
+      "latestObservation": {
+        "checkedAt": "2026-12-21T09:47:41.453Z",
+        "upstreamStatus": "alive",
+        "upstreamDetail": "ok",
+        "goneDetectedAt": null,
+        "lastKnownRepoFullName": "Aetherfield/hb-cli"
+      }
+    },
+    {
+      "schema": "https://gitreceipt.dev/envelope/v0.1",
+      "recordId": "PR_kwDOVu2ZIM8AAAABYcnO-w",
+      "revision": 1,
+      "canonicalization": "rfc8785",
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "github:pr:PR_kwDOVu2ZIM8AAAABYcnO-w",
+            "digest": {
+              "sha256": "fec3f364560c114400f185c349f59158a1abf916eb82d14c3a5fec7cca949f65",
+              "sha384": "e73c65a9f3661da47885e08f054acfd7bc8f0c90d9ea71e5be1566712d51b568ca899b2b302b37a3ba4c5c4b258b67e2",
+              "sha3_256": "6d8cd0085d6a1292abc6f4f4217cd6c5b3dc1452b48fcc74325cbea11a0a181a"
+            }
+          }
+        ],
+        "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+        "predicate": {
+          "capturedAt": "2026-12-21T09:47:41.453Z",
+          "captureMode": "incremental",
+          "collector": {
+            "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+            "workflowSha": "e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+            "apiOrigin": "https://api.github.com"
+          },
+          "contributor": {
+            "platform": "github",
+            "userId": 67494671,
+            "loginAtCapture": "Aether-254",
+            "accountType": "User"
+          },
+          "repository": {
+            "repoId": 1458411808,
+            "nodeId": "R_kgDOVu2ZIA",
+            "fullNameAtCapture": "Aetherfield/hb-cli",
+            "ownerId": 354842450,
+            "ownerType": "Organization",
+            "isExternal": true,
+            "isFork": false,
+            "createdAt": "2026-11-15T03:36:44Z",
+            "starsAtCapture": 2,
+            "primaryLanguage": "Go",
+            "licenseSpdx": "MIT"
+          },
+          "pullRequest": {
+            "nodeId": "PR_kwDOVu2ZIM8AAAABYcnO-w",
+            "number": 37,
+            "title": "withdraw: say that both accounts are your own",
+            "state": "MERGED",
+            "createdAt": "2026-12-20T12:12:44Z",
+            "mergedAt": "2026-12-20T12:16:22Z",
+            "closedAt": "2026-12-20T12:16:22Z",
+            "baseRefName": "main",
+            "headCommitSha": "184cc2a498d4793c360bf9586500cfdd6cf72b84",
+            "mergeCommitSha": "b5cb7637a6d2f4fefe57c51c5bfee37c28a6f21f",
+            "gitObjects": {
+              "mergeCommitTreeSha": "8398054f5c7fbdf3e46a98932d26e545c49c0c9b",
+              "mergeCommitParentShas": [
+                "7a507292e5427720964e86785e7cc8d954d8db36"
+              ]
+            },
+            "mergedBy": {
+              "userId": 67494671,
+              "loginAtCapture": "Aether-254"
+            },
+            "authorAssociation": "CONTRIBUTOR",
+            "additions": 11,
+            "deletions": 10,
+            "changedFiles": 3,
+            "diffStatus": "hashed",
+            "diffSizeBytes": 4961
+          },
+          "privateArchive": null
+        }
+      },
+      "bundle": null,
+      "extraSignatures": [],
+      "temporalAnchors": [],
+      "latestObservation": {
+        "checkedAt": "2026-12-21T09:47:41.453Z",
+        "upstreamStatus": "alive",
+        "upstreamDetail": "ok",
+        "goneDetectedAt": null,
+        "lastKnownRepoFullName": "Aetherfield/hb-cli"
+      }
+    },
+    {
+      "schema": "https://gitreceipt.dev/envelope/v0.1",
+      "recordId": "PR_kwDOVu2ZIM8AAAABYcr6Kg",
+      "revision": 1,
+      "canonicalization": "rfc8785",
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "github:pr:PR_kwDOVu2ZIM8AAAABYcr6Kg",
+            "digest": {
+              "sha256": "406aa2506afffb66f74b524450d30cedb9a9fa538c9f865a97e9c2382107355e",
+              "sha384": "71c244a2b1df5a3321293e81ea134dcc1ac1b69ba4ae30992bb45ef05858d112e0c3fd91822752815253daed9860aab1",
+              "sha3_256": "071f0a2558541540ce15642b10d6969339be09d6692cedeabcc3673b6b7c8bb3"
+            }
+          }
+        ],
+        "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+        "predicate": {
+          "capturedAt": "2026-12-21T09:47:41.453Z",
+          "captureMode": "incremental",
+          "collector": {
+            "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+            "workflowSha": "e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+            "apiOrigin": "https://api.github.com"
+          },
+          "contributor": {
+            "platform": "github",
+            "userId": 67494671,
+            "loginAtCapture": "Aether-254",
+            "accountType": "User"
+          },
+          "repository": {
+            "repoId": 1458411808,
+            "nodeId": "R_kgDOVu2ZIA",
+            "fullNameAtCapture": "Aetherfield/hb-cli",
+            "ownerId": 354842450,
+            "ownerType": "Organization",
+            "isExternal": true,
+            "isFork": false,
+            "createdAt": "2026-11-15T03:36:44Z",
+            "starsAtCapture": 2,
+            "primaryLanguage": "Go",
+            "licenseSpdx": "MIT"
+          },
+          "pullRequest": {
+            "nodeId": "PR_kwDOVu2ZIM8AAAABYcr6Kg",
+            "number": 38,
+            "title": "Prepare v0.2.5",
+            "state": "MERGED",
+            "createdAt": "2026-12-20T12:21:35Z",
+            "mergedAt": "2026-12-20T12:27:42Z",
+            "closedAt": "2026-12-20T12:27:42Z",
+            "baseRefName": "main",
+            "headCommitSha": "098ce8aec7d2f2484a8897a6afe21f1594bf3aaa",
+            "mergeCommitSha": "d27188d3b3588a7fc641a1dac1a7f6b14576be4c",
+            "gitObjects": {
+              "mergeCommitTreeSha": "de8c66348f1b243ea173051abc29416ed6728977",
+              "mergeCommitParentShas": [
+                "b5cb7637a6d2f4fefe57c51c5bfee37c28a6f21f"
+              ]
+            },
+            "mergedBy": {
+              "userId": 67494671,
+              "loginAtCapture": "Aether-254"
+            },
+            "authorAssociation": "CONTRIBUTOR",
+            "additions": 1,
+            "deletions": 1,
+            "changedFiles": 1,
+            "diffStatus": "hashed",
+            "diffSizeBytes": 115
+          },
+          "privateArchive": null
+        }
+      },
+      "bundle": null,
+      "extraSignatures": [],
+      "temporalAnchors": [],
+      "latestObservation": {
+        "checkedAt": "2026-12-21T09:47:41.453Z",
+        "upstreamStatus": "alive",
+        "upstreamDetail": "ok",
+        "goneDetectedAt": null,
+        "lastKnownRepoFullName": "Aetherfield/hb-cli"
+      }
+    },
+    {
+      "schema": "https://gitreceipt.dev/envelope/v0.1",
+      "recordId": "PR_kwDOVu2ZIM8AAAABYd1EWQ",
+      "revision": 1,
+      "canonicalization": "rfc8785",
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "github:pr:PR_kwDOVu2ZIM8AAAABYd1EWQ",
+            "digest": {
+              "sha256": "71895e849a89e7b1e07c0f9379e377d331ef096bc8590922fa91e2904e96e3ae",
+              "sha384": "d71f558feaa5988492d7fececfa740536cb3c2666f98dbfa9c87d7d68ef97a24dabd864472e4c33fd2c3599176547b85",
+              "sha3_256": "08de65114171d4693e4c2b7da135e8288f58883e5e433f1ec7c5e483d122932f"
+            }
+          }
+        ],
+        "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+        "predicate": {
+          "capturedAt": "2026-12-21T09:47:41.453Z",
+          "captureMode": "incremental",
+          "collector": {
+            "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+            "workflowSha": "e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+            "apiOrigin": "https://api.github.com"
+          },
+          "contributor": {
+            "platform": "github",
+            "userId": 67494671,
+            "loginAtCapture": "Aether-254",
+            "accountType": "User"
+          },
+          "repository": {
+            "repoId": 1458411808,
+            "nodeId": "R_kgDOVu2ZIA",
+            "fullNameAtCapture": "Aetherfield/hb-cli",
+            "ownerId": 354842450,
+            "ownerType": "Organization",
+            "isExternal": true,
+            "isFork": false,
+            "createdAt": "2026-11-15T03:36:44Z",
+            "starsAtCapture": 2,
+            "primaryLanguage": "Go",
+            "licenseSpdx": "MIT"
+          },
+          "pullRequest": {
+            "nodeId": "PR_kwDOVu2ZIM8AAAABYd1EWQ",
+            "number": 40,
+            "title": "mcp: fix what trying it in Claude Code turned up",
+            "state": "MERGED",
+            "createdAt": "2026-12-20T14:29:46Z",
+            "mergedAt": "2026-12-20T14:33:56Z",
+            "closedAt": "2026-12-20T14:33:56Z",
+            "baseRefName": "main",
+            "headCommitSha": "9acb1fa9a9fa1361ebc25376ada9bfed9b864d9c",
+            "mergeCommitSha": "12cdd6b832e61d6db3322c2ce6eb96a713a446b5",
+            "gitObjects": {
+              "mergeCommitTreeSha": "0d4ce5a903949dedfedb8d283bba0cf1746ab4e7",
+              "mergeCommitParentShas": [
+                "9d09a7b6f69854b85c9b4baa8644bfa1e6771b88"
+              ]
+            },
+            "mergedBy": {
+              "userId": 67494671,
+              "loginAtCapture": "Aether-254"
+            },
+            "authorAssociation": "CONTRIBUTOR",
+            "additions": 182,
+            "deletions": 60,
+            "changedFiles": 8,
+            "diffStatus": "hashed",
+            "diffSizeBytes": 23610
+          },
+          "privateArchive": null
+        }
+      },
+      "bundle": null,
+      "extraSignatures": [],
+      "temporalAnchors": [],
+      "latestObservation": {
+        "checkedAt": "2026-12-21T09:47:41.453Z",
+        "upstreamStatus": "alive",
+        "upstreamDetail": "ok",
+        "goneDetectedAt": null,
+        "lastKnownRepoFullName": "Aetherfield/hb-cli"
+      }
+    },
+    {
+      "schema": "https://gitreceipt.dev/envelope/v0.1",
+      "recordId": "PR_kwDOVu2ZIM8AAAABYd4BfQ",
+      "revision": 1,
+      "canonicalization": "rfc8785",
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "github:pr:PR_kwDOVu2ZIM8AAAABYd4BfQ",
+            "digest": {
+              "sha256": "4c0f0ac4dd39b2521acc30feb4d5dc4292ee32e36e68d5e250aaa8c4c8c631a7",
+              "sha384": "d8678d461322f5e27cd9bb1038a37bced9f86d2e7be6abe3abe1b27ae9b01cd1f5753399b152b451eadaaa8a0c437247",
+              "sha3_256": "d301287a5d0d8868b79b0ae61e258bf7d8ae76bd84e361ef08af346e1136135a"
+            }
+          }
+        ],
+        "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+        "predicate": {
+          "capturedAt": "2026-12-21T09:47:41.453Z",
+          "captureMode": "incremental",
+          "collector": {
+            "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+            "workflowSha": "e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+            "apiOrigin": "https://api.github.com"
+          },
+          "contributor": {
+            "platform": "github",
+            "userId": 67494671,
+            "loginAtCapture": "Aether-254",
+            "accountType": "User"
+          },
+          "repository": {
+            "repoId": 1458411808,
+            "nodeId": "R_kgDOVu2ZIA",
+            "fullNameAtCapture": "Aetherfield/hb-cli",
+            "ownerId": 354842450,
+            "ownerType": "Organization",
+            "isExternal": true,
+            "isFork": false,
+            "createdAt": "2026-11-15T03:36:44Z",
+            "starsAtCapture": 2,
+            "primaryLanguage": "Go",
+            "licenseSpdx": "MIT"
+          },
+          "pullRequest": {
+            "nodeId": "PR_kwDOVu2ZIM8AAAABYd4BfQ",
+            "number": 41,
+            "title": "Prepare v0.2.6",
+            "state": "MERGED",
+            "createdAt": "2026-12-20T14:34:44Z",
+            "mergedAt": "2026-12-20T14:40:09Z",
+            "closedAt": "2026-12-20T14:40:09Z",
+            "baseRefName": "main",
+            "headCommitSha": "a841576e763ba26ffe8a30eecd21b5944ad689a9",
+            "mergeCommitSha": "06f889a03ca05b8f19bd8e9485814d92fbd566a4",
+            "gitObjects": {
+              "mergeCommitTreeSha": "987be6fdb11adcbd84bbddff88b6fae9d399109c",
+              "mergeCommitParentShas": [
+                "12cdd6b832e61d6db3322c2ce6eb96a713a446b5"
+              ]
+            },
+            "mergedBy": {
+              "userId": 67494671,
+              "loginAtCapture": "Aether-254"
+            },
+            "authorAssociation": "CONTRIBUTOR",
+            "additions": 1,
+            "deletions": 1,
+            "changedFiles": 1,
+            "diffStatus": "hashed",
+            "diffSizeBytes": 115
+          },
+          "privateArchive": null
+        }
+      },
+      "bundle": null,
+      "extraSignatures": [],
+      "temporalAnchors": [],
+      "latestObservation": {
+        "checkedAt": "2026-12-21T09:47:41.453Z",
+        "upstreamStatus": "alive",
+        "upstreamDetail": "ok",
+        "goneDetectedAt": null,
+        "lastKnownRepoFullName": "Aetherfield/hb-cli"
+      }
+    },
+    {
+      "schema": "https://gitreceipt.dev/envelope/v0.1",
+      "recordId": "PR_kwDOVu2ZIM8AAAABYdH3pw",
+      "revision": 1,
+      "canonicalization": "rfc8785",
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "github:pr:PR_kwDOVu2ZIM8AAAABYdH3pw",
+            "digest": {
+              "sha256": "09ea9980f89f9b18c266de131c2fbe40493bb59f2dcd9dad43aa1302a4514689",
+              "sha384": "51b890b9b43750009629071b25555dbef4fb2d2029bf086b1ccfd7bfb76645c2ddd106c0b28e511753f21a5365c158a5",
+              "sha3_256": "c370e2bafa77d3f1c16063e90ff4f8206fea740b6ea2371a8f9737f69e31ba25"
+            }
+          }
+        ],
+        "predicateType": "https://gitreceipt.dev/schemas/github-pr/v0.1",
+        "predicate": {
+          "capturedAt": "2026-12-21T09:47:41.453Z",
+          "captureMode": "incremental",
+          "collector": {
+            "workflowRef": "https://github.com/gitreceipt/gitreceipt/.github/workflows/sync.yml@e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+            "workflowSha": "e4c5ea5cb8e30fe764542086ea74db5dd73ce6ce",
+            "apiOrigin": "https://api.github.com"
+          },
+          "contributor": {
+            "platform": "github",
+            "userId": 67494671,
+            "loginAtCapture": "Aether-254",
+            "accountType": "User"
+          },
+          "repository": {
+            "repoId": 1458411808,
+            "nodeId": "R_kgDOVu2ZIA",
+            "fullNameAtCapture": "Aetherfield/hb-cli",
+            "ownerId": 354842450,
+            "ownerType": "Organization",
+            "isExternal": true,
+            "isFork": false,
+            "createdAt": "2026-11-15T03:36:44Z",
+            "starsAtCapture": 2,
+            "primaryLanguage": "Go",
+            "licenseSpdx": "MIT"
+          },
+          "pullRequest": {
+            "nodeId": "PR_kwDOVu2ZIM8AAAABYdH3pw",
+            "number": 39,
+            "title": "Say whose rate the withdraw fee follows, and who paused a Zyese run",
+            "state": "MERGED",
+            "createdAt": "2026-12-20T13:12:18Z",
+            "mergedAt": "2026-12-20T13:16:12Z",
+            "closedAt": "2026-12-20T13:16:13Z",
+            "baseRefName": "main",
+            "headCommitSha": "e7eb82fc052d7860acd4120e86310f5181ea3c87",
+            "mergeCommitSha": "5f91680ba97cf2214384c3ae3af0a945570e59b4",
+            "gitObjects": {
+              "mergeCommitTreeSha": "81b510a6ae370140bd79e6b14ba75448e16e4cad",
+              "mergeCommitParentShas": [
+                "4934249416b5095e3b5d2384975c943e33d6194d"
+              ]
+            },
+            "mergedBy": {
+              "userId": 67494671,
+              "loginAtCapture": "Aether-254"
+            },
+            "authorAssociation": "CONTRIBUTOR",
+            "additions": 129,
+            "deletions": 14,
+            "changedFiles": 5,
+            "diffStatus": "hashed",
+            "diffSizeBytes": 10295
+          },
+          "privateArchive": null
+        }
+      },
+      "bundle": null,
+      "extraSignatures": [],
+      "temporalAnchors": [],
+      "latestObservation": {
+        "checkedAt": "2026-12-21T09:47:41.453Z",
         "upstreamStatus": "alive",
         "upstreamDetail": "ok",
         "goneDetectedAt": null,
@@ -7332,12 +8144,38 @@
       {
         "headSeq": 1,
         "headDigest": "e492e4d9e4d3938765cc919ec6b3c73745599518c7c74e4bbb49a507f23fe145",
-        "otsBase64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEI5JLk2eTTk4dlzJGexrPHN0VZlRjHx05Lu0mlB/I/4UX/8AgAYYCL9r8kwAjwIInYj1M39GWdu83xMhjJHDFj16KqZZwRUaeAwQsRr3xpCPAQAjC2ie5+3FNxMwt1Mzcv6QjwIKGZ50kyi9dtaD/Jhq5XmUc9TecnOBiLSnnnd83ZmAVQCPEgr1h8tEJKXT6e61LebgwtonPfrn7GR2VW9dnaB0iWeWkI8CDYRhQz1eiBZL5zAeQQ9Q38c28qCcwY4f70TwAoSgJRDQjxBGsntYfwCCh+AJcccpBWAIPf4w0u+QyOLi1odHRwczovL2FsaWNlLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmf/8AgZ11GmDW2h6AjwIFspgBYTt5S4TbsY9yA8qZpQ2DEdb2SFtGjicw5FHgd+CPAgW4iLwOrrbplu1x8BDhMMZFkPKf4aR2XGvzy5w0o1zrMI8BD3UhT0Oei8hu7AP/jLvlAoCPEg6F3T+yBA+5Me1EbXRyn1OhC64QN+PKyf7ArcvFYYwhII8CA2SO2uWqtGYLmaeVsCUZY5SRBZWH0z2B3IT+udgrIv1AjwIE6NW/fmKcOtXEoA8mGhF4kvc+/a72DeHq9vsVktVJe0CPEEaye1h/AIotaQbIgeCIoAg9/jDS75DI4sK2h0dHBzOi8vYm9iLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmf/8BAiOvuIoy9cGd59RqiPs/1UCPEgDCXOGkGkk7hy8HVSVvNxCGHcs8YW3GQ2h4LuMgv9t+II8SAb/6++LbTbqwOhX620RplhB+KzRziV0Yurv+KXVkiPhgjxINEgsSzrThwL0gM2dajHsC+GLrvJtfQ3OWldotnz3bEsCPAgLmgqbMfvjZU+o9T2B/GlQrNgzAhNozc8fnUCUL7n28cI8QRrJ7WG8AjKxLdoWF8/1gCD3+MNLvkMjiMiaHR0cHM6Ly9idGMuY2FsZW5kYXIuY2F0YWxsYXh5LmNvbfAQdPvtaNWLkb4Uh95mFAvjbgjxIDdD8rmwGLf2wLpdsc7VgoNSGLaJE50CBqeVzGWuxLxGCPAgAMOkbve8mQ5pb15Y7RoVtGEotl4D9e4Z1fZyocwTVpII8SAyQX1E3krSzC50nEWYiDtNJcio0hCDvRldZqijKkKTkwjxICQA1JFgFgvzUaTE8QxLUZmYI6k2I9/r7T9OMd8m7HBYCPAg9dk0iKtmSX+d0/CQU2EbT2AVYkfrU3rQAFZ6TVuSLG0I8QRrJ7WG8AgezFsZPnsg3gCD3+MNLvkMjikoaHR0cHM6Ly9maW5uZXkuY2FsZW5kYXIuZXRlcm5pdHl3YWxsLmNvbQ==",
+        "otsBase64": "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",
+        "status": "confirmed",
+        "bitcoinBlockHeight": 980916
+      },
+      {
+        "headSeq": 2,
+        "headDigest": "26b2799910824047da0ff5a1f2b8e91d8749ac9aa17d86a161dd584e12ecca6d",
+        "otsBase64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIJrJ5mRCCQEfaD/Wh8rjpHYdJrJqhfYahYd1YThLsym3/8AgCz/mTAuyzLgjwIILhShXADeMOhqaMY5M88hww4mfKx6B2ZIv8RSaOp/DnCPAgNkdhT2rwzVCEKnHUMVpw3m9Pj4ghivV6HB2PbQ90RUUI8BARe8tlu5vwGPcVCbI4n7tRCPEgsVx8lseSZZIiSBtY/sJee6tQymcEOFiplJcupue3dbkI8CAyW3XlHcNe1SSZkFa7/ZGNi8ks9CLAzfibNS/+IG6RnAjxIIhS6+97rHBtRFKf/bu0SoBL0axQzXjpoFLQYA+vpbUOCPEEayj11fAI1i7OH6bcwgQAg9/jDS75DI4sK2h0dHBzOi8vYm9iLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmf/8BDBYM4g5LWlW9npJuor7VOmCPAg2avi7r6YJx8o0PY5QhEk3yVfJhOgDSP58II2WmiSfH4I8CDpqNl3rF6H62lOOQMKY1OtGTKiHdzZsz7EOIqm7HNlkwjwIBxcB2mAsT67uxAvdSoKhUQkYc3xBpmTZXcDyHL3leZyCPEgq6H/hzRUCIW8d3LHBl9DxAwxOabeFVpdtgqW/2b3PoYI8QRrKPXV8AiZt9E5OKkcogCD3+MNLvkMjikoaHR0cHM6Ly9maW5uZXkuY2FsZW5kYXIuZXRlcm5pdHl3YWxsLmNvbf/wCNl0Qb0KDSkCCPAQFhy9o/QZf34VZArxcUe/ggjxIA6nebJXb1z/lkCddZMoXee2ljaLNhJLysvlUIHkiulvCPAgovfbtdTrLCb1t6QRitP4NkILDPhUrDMg4ECnt8T7m6EI8CAdYk7zaaRATFa4KfWGZSTdmDMgVxN0Q8tTVyDvz1nubAjxBGso9dXwCKWUjK/UaI/7AIPf4w0u+QyOLi1odHRwczovL2FsaWNlLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmfwEOIUDmXm6xzzKtJHl3eai70I8CAaE6ayzygWj/EpXxfZ3YhJb2ZOIA04VHsqlwmJuzij4gjxIAr/Yy+lZf7Xl4Pzzit0f3ioayNuPATmRUGEByQyZFKvCPEEayj11PAILXF+AVLlaXMAg9/jDS75DI4jImh0dHBzOi8vYnRjLmNhbGVuZGFyLmNhdGFsbGF4eS5jb20=",
         "status": "pending",
         "bitcoinBlockHeight": null
       }
     ],
-    "headers": []
+    "headers": [
+      {
+        "schema": "https://gitreceipt.dev/bitcoin-header/v0.2",
+        "height": 980916,
+        "headerHex": "00802b29f65af188bde3373afd62869f43185f0c6bd07970b15b00000000000000000000fa7e2bbd2f47c5694e52c3cc64e39dd5f3bbef7cd9fc97402a6f95df2f04f31e60bc276b091702173ce51d3d",
+        "blockHash": "000000000000000000014ae60e8de27286668bcecaf4849c0768e175230dc83d"
+      },
+      {
+        "schema": "https://gitreceipt.dev/bitcoin-header/v0.2",
+        "height": 980959,
+        "headerHex": "00009536e6b20835a4c75f9a7b386dcc7614502ece460a71260f020000000000000000008c132ce970a3d2c2ae279116a0d77d032844bd6daaccb3b0cc665f1f045181750014286b09170217a233a2d7",
+        "blockHash": "00000000000000000001cf61ef7b2c03ef8ab5c1ce13712a3af6139b7ef2a23f"
+      },
+      {
+        "schema": "https://gitreceipt.dev/bitcoin-header/v0.2",
+        "height": 980972,
+        "headerHex": "00000026d6292182f438fb694269f7c3b0f8ed59f52f42b8140e010000000000000000001a4593e346c793abb0baa0afdd5364d1deb046620e33adcc35e37d7b13064b37272c286b09170217342f1b51",
+        "blockHash": "00000000000000000000b81601f527e6970e334bef9a69d73368f8234c522d9c"
+      }
+    ]
   },
   "receipts": [
     {
@@ -7360,6 +8198,20 @@
       "commitSha": "e597d48bcdc3e835e8e301891b676a3fd30dc9b8",
       "payload": "tree c793fcfb912b36d6f6f6846cdc25597a1b5158dd\nparent afa521671b7316240306676d38a428e8209f5d44\nparent e7ad9f13228fdd9cbeb2bc36e79d98f8281e928d\nauthor 钱熙宸 <67494671+got991@users.noreply.github.com> 1642685522 +0800\ncommitter GitHub <noreply@github.com> 1642685522 +0800\n\nMerge pull request #5 from got991/got991-patch-1\n\nCreate CONTRIBUTING.md",
       "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsBcBAABCAAQBQJh6WRSCRBK7hj4Ov3rIwAAwAcIAJ2gu+rzluHzuKEfXNu1XQrm\nX2apYE2npJiuua7utqt6LH2qSx/vduMuBgsyTkuU6iEqeO6NP40WJNzOm6NHS999\n8Ktof2VFM6Xq2OR6zHEO5+vOL+U97b5n+11HT308NzLs66Bxc0Vlqav1+ey8FbWd\n6VjxgxTpRjOMnGCyWLD5L28OD3gHm72fxNc4sijW9zuJalWIgMVzYEaK7EZTlGQP\n+P4YPn8ez4trX6MmLLyqd9jywySCyJo6QFDuzh6Ym9Mx5UEG2xnrxoGOlRg4TMoK\n+ogGQbxIz0fS9oKXAjHsM52i+PGqkcQdyq11O4RJDTgYZztXDxwXjlid3qJjgIc=\n=AeyH\n-----END PGP SIGNATURE-----\n"
+    },
+    {
+      "schema": "https://gitreceipt.dev/origin-receipt/v0.2",
+      "recordId": "PR_kwDOMgxih85_TCEg",
+      "commitSha": "045568c20fe2678c5d7cf023ca88139d461e1c07",
+      "payload": "tree 843723135daae3f8273f92ecab3ccf6dc02cdc93\nparent 83a6ca9a68693c24da3d48c449b0225d3be8a688\nparent 8d8b558ad25ccbbb673277d24edd8bfda4311ab7\nauthor YanLite <140497871+Emperor-Yan@users.noreply.github.com> 1772155012 +0800\ncommitter GitHub <noreply@github.com> 1772155012 +0800\n\nMerge pull request #2 from Aether-254/main\n\n解压rar文件",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJpoPCECRC1aQ7uu5UhlAAAmYQQAGcy0julQq0BBoMhnoQ1I2K0\nNBX+NagUF/KMwHZtrLioHTuWK5h7Y5Aeiny4FMmEHmVpLDdgX6c7aAqDePAZvpn9\nAoUx0g6QRgiYjoswfIZpfOBdd8u3e3K+Mk0WwTfnoXfCCkjCuITcqEtKGfhcE0nQ\nYE+pAL35+Q+NZqKJ/S/rBYkGAg9KS34d3idrfOYAjArY1X0pxnn2DaeU3wPt4wlv\n/20N+lFnwlKQRm4StATKLPBBtaeCAEBGL2CI5ROQkdpHK4s788tDGHBc19dA4Tp/\nJBZUwlqSUUXhU/pday5NRlAdDEbrWwHSn7xtlO8tSghxzIcjah+3o4evUOGi1FnZ\nnd2gWDA8DMNDcy37QyL5XfrmW63mzoVPoujtrKS67qOZEX7fLag/e10Xxh5FGa2Y\nlRKBFJ17H8VMP6KVXvI1OLom0RmYcMq07Zu9xIxJj3qqV8rz2iiMX753XI2DCvuM\nEuslHW6032dKArwIhtD07cbwX31jJz9Lgp7+cb33IHc2Fxg1/dq0sUtSDcyvyD1P\nMt8hHg5I7V6pI0Vru9VDYE1o3Yipx+qzImmQ9+7pHJp5n5lrqkxSkCb4VwhtofM+\nRIsfkE3kF41KcvblZaaLU0m21coVS3BAM7rNeKnxvgkXgHLMi1M1BXSSyRP5y/Zo\n0Reccv4pBkk3QsWUPm9E\n=hldz\n-----END PGP SIGNATURE-----\n"
+    },
+    {
+      "schema": "https://gitreceipt.dev/origin-receipt/v0.2",
+      "recordId": "PR_kwDOOx14fM8AAAABEbA0Og",
+      "commitSha": "b972cdb7a7537edfdeec41464700a66aeb24db25",
+      "payload": "tree 56bc1f5665c23b90217554da338b9777a3a81feb\nparent 6d947d26a76b94d9c63531ac932c2d0a1e2c06ff\nparent 51bbdc2d816758bbdd795520936a18ed08b9a022\nauthor lurk <yan275947@gmail.com> 1791517079 +0800\ncommitter GitHub <noreply@github.com> 1791517079 +0800\n\nMerge pull request #201 from Aether-254/perf/dialog-hover-jank\n\nperf(frontend): reduce main-thread work while dock dialogs are open",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqyGGXCRC1aQ7uu5UhlAAAM3IQABl9hJJ/tt1vyjKMbsxi+oGK\nIdJ2sSRsR3rzsvlm/efpyJAr/swC4anTy2c9Kb3Te97h2yOMMBJljtj9M2CANWcI\nXO/6cI8nM6v40VzqbnIlebNvsrrl+03YMykr0qPjqGQb81cQcSbhTodEebuPVuH4\nX+mNirhsV6zAEMnZanrfV67txzSOgsL69GLdFJ9hkqi4cctvkg+i3JemjBTvWsBJ\nGLLC5MqlgeC8V8LLjFO8q4d9gdn2ST2OBVAooNciBGWDRw0inTOYJOxQ/kul0PV/\nNz++0n6KE0Mv0IKUD7y5bZmxcOu41AkEzexLNVW3Luwcn8JAWeaLaomFY5QilcCX\n8XhAnMmLAtuI/GzmcmW1/AKX7Zul2aysppXIgrtf8rI39+uB/bjUanSNlHpIa3tt\nwFdFGOCGowcqBWqDyEX7SBeuJB805r+sRT8nAW1KXDxAL1ok1oNoIw3Cz1mkSYmB\ndXyIuofyU31ppPGw1goJsJGq9mVNDy1cSjyaM/7oi+sOLD7FQ9Ze1Q5tFksRI0A1\nQFcQZrl7RWVmw7SN/M+o4EUcI9Bds+o1aj7sWdhVUlDTv5x28EnteHkZ57PdO4ou\n+2vb2zqtt2b0ZnXRHuuK47UJq1/sNk4PJ96X2RXCl8DavnVoLJvYG7VX+03RC8/g\nsBAa3d93U974hl9eotZ+\n=eYpA\n-----END PGP SIGNATURE-----\n"
     },
     {
       "schema": "https://gitreceipt.dev/origin-receipt/v0.2",

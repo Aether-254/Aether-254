@@ -1,0 +1,7 @@
+{
+  "schema": "https://gitreceipt.dev/origin-receipt/v0.2",
+  "recordId": "PR_kwDOOx14fM8AAAABEbA0Og",
+  "commitSha": "b972cdb7a7537edfdeec41464700a66aeb24db25",
+  "payload": "tree 56bc1f5665c23b90217554da338b9777a3a81feb\nparent 6d947d26a76b94d9c63531ac932c2d0a1e2c06ff\nparent 51bbdc2d816758bbdd795520936a18ed08b9a022\nauthor lurk <yan275947@gmail.com> 1791517079 +0800\ncommitter GitHub <noreply@github.com> 1791517079 +0800\n\nMerge pull request #201 from Aether-254/perf/dialog-hover-jank\n\nperf(frontend): reduce main-thread work while dock dialogs are open",
+  "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqyGGXCRC1aQ7uu5UhlAAAM3IQABl9hJJ/tt1vyjKMbsxi+oGK\nIdJ2sSRsR3rzsvlm/efpyJAr/swC4anTy2c9Kb3Te97h2yOMMBJljtj9M2CANWcI\nXO/6cI8nM6v40VzqbnIlebNvsrrl+03YMykr0qPjqGQb81cQcSbhTodEebuPVuH4\nX+mNirhsV6zAEMnZanrfV67txzSOgsL69GLdFJ9hkqi4cctvkg+i3JemjBTvWsBJ\nGLLC5MqlgeC8V8LLjFO8q4d9gdn2ST2OBVAooNciBGWDRw0inTOYJOxQ/kul0PV/\nNz++0n6KE0Mv0IKUD7y5bZmxcOu41AkEzexLNVW3Luwcn8JAWeaLaomFY5QilcCX\n8XhAnMmLAtuI/GzmcmW1/AKX7Zul2aysppXIgrtf8rI39+uB/bjUanSNlHpIa3tt\nwFdFGOCGowcqBWqDyEX7SBeuJB805r+sRT8nAW1KXDxAL1ok1oNoIw3Cz1mkSYmB\ndXyIuofyU31ppPGw1goJsJGq9mVNDy1cSjyaM/7oi+sOLD7FQ9Ze1Q5tFksRI0A1\nQFcQZrl7RWVmw7SN/M+o4EUcI9Bds+o1aj7sWdhVUlDTv5x28EnteHkZ57PdO4ou\n+2vb2zqtt2b0ZnXRHuuK47UJq1/sNk4PJ96X2RXCl8DavnVoLJvYG7VX+03RC8/g\nsBAa3d93U974hl9eotZ+\n=eYpA\n-----END PGP SIGNATURE-----\n"
+}
