@@ -1,0 +1,7 @@
+{
+  "schema": "https://gitreceipt.dev/origin-receipt/v0.2",
+  "recordId": "PR_kwDOQK2VMM7DOaJY",
+  "commitSha": "10392c7af09865721ebb840c982b1b4c4e47a246",
+  "payload": "tree 11f9731e1dc00d8ffe75a143ca77ffcd9b8f4a8d\nparent 8ad020cd7e526c66a53199313a34ab3b5f50e03a\nparent 6a654610736b15e7b41574e24364e2d66f83f18e\nauthor 撅了十一万四千五百一十四只鸽子 <98728586+QianMo0721@users.noreply.github.com> 1770892906 +0800\ncommitter GitHub <noreply@github.com> 1770892906 +0800\n\nMerge pull request #47 from Aether-254/1.21.2-3\n\n去除 AI 提示词注入/1.21.2-3",
+  "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJpja5qCRC1aQ7uu5UhlAAAcyUQABlk3EwppGDohApBXcMHAuBb\nx65jHhzmz1iX/GUiegalaq8l3OEAodBIW1/HtHj42SJLm6peHAgXBH7Olz3YkdRn\nURhjicObxvZUwJRRmeS8zr8Y6IyCmVIkxrnujCAgvGNG5dJ141myNYy3gqVUShBT\nObpu59V5ixciZmW2XY5bfBS+3MNBrg+BjFoUDcFrpDJx+QIMXkNtK0iycFQF8nRS\np4316B4KuxEtHHbIn17R7G+2nJtuxFhTU9b9aHVS3tkSQYHV1160lGhdTo2nCkv+\n15/ShUxrTmIxhtjG1GC0iZ2sDAZ+bHc0r2f2u7AxU8OhCFJmK0w+wSV655IgdxjX\ngpd7o916YVryMX1ZKNZfG7HZRWMXM05dIWm5NwjU57BsLKKrPi2M2efNEe6+zvIG\ngF/SxlcOetDxh5pJM1OX5reKxE0fOSup8s40+oejL3ubImvlgZBQ7pUJ7OpJXeLZ\nwihYVuA+56xPH+wDNJAq5fKmW3eKF5Wd6JfAj4ZlxIah9Kk5Z0VgC3qSNvWDy2Fp\nivM9/HkiXg+o1oHSGO6Jo5vs4MaUSCBhtnAIImvmBEWI058oRQa50JQOnA2ZxFE4\nANbeLT5lqHkY4W8+N5NU4VE5elEedfYW+z7Ioz+ePnvci5GiotG0fFmsTvLQvrz8\nF8vFvjD0CrQXprC1z6AN\n=NjWl\n-----END PGP SIGNATURE-----\n"
+}

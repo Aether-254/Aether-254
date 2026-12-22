@@ -1,0 +1,7 @@
+{
+  "schema": "https://gitreceipt.dev/origin-receipt/v0.2",
+  "recordId": "PR_kwDOQwcQ5s8AAAABHC_14Q",
+  "commitSha": "b0e38209cbea6f27b2da884b7af1eddf2a568498",
+  "payload": "tree d0f203ecc0afcf1357da8ee92f6d8e50285aaceb\nparent de395be400043370780d1eabe0d4e21e3edce97f\nparent 7a3eccf7526a244a057199cf69122247aee7a517\nauthor small-lovely-cat <77799160+small-lovely-cat@users.noreply.github.com> 1791705759 +0800\ncommitter GitHub <noreply@github.com> 1791705759 +0800\n\nMerge pull request #1 from Aether-254/fix/redenvelope-review-findings\n\nfix(redenvelope): address claim risk review feedback",
+  "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqy0KfCRC1aQ7uu5UhlAAAlL8QAALgm222CPinU6ohEkfWbrmh\ncvCmXTsJ1nJ0U2p3JnmLnKqAne2Zm91VewjYLRideqKhfh/WGX5/7cIB2hnUpX9H\n5vBVUlgwvp1lrvfDGIRS9C6NypRnTagUvoK465m+5zm4tVCHvY1TCr3YVfPJBFOX\nN8EYJo+n0tROORb01Gf2EnqtWIO7NTYp+4XFqfNvXEAYOWKSl/U1ravm01sUEtJS\nmMQpH9vFuSbKUZoj/Ohnuanbc6c32P7miBcbIXPsEDMrsxfeIoM6wHoa2OnKaI3W\n/T+lVGZjG6LMDmR+kAT7ojJ731D40iXm9gtb9If6eZjoZtdb/hBITbC/8PdtH7Kv\n5aLM5Brs/Oi14sUShA4/hnlZBLqpah01aZzckie4sVgTD402g5MMho2zEjYmNIPt\nw4unmLR3a4SIjJ4F0c+xPCfMM5xaW7+JvqNoDPaNeSIvZ1cZADtmy7FJ4sIuz5dB\n83fGmxoPHm0QyV9Bh9hA5sjNZNhg1RTbdfGQPpWe+jYAQmfCYbRZ7EXrZAHULiOl\n6Ei9YQ3pRcf6QHdJFVldCXkC96RQgMwS0DPLMhj+XUkt4zjodbrTMGn7oeKmb5Ub\nJj91TPjw7EsJZNpnxSzg7T0jGNApXKhLUZx/ezg7duHfTcszqvZae5y3q5cjJ+4c\nRO1+dZywu7l+9LPNfXps\n=qYNU\n-----END PGP SIGNATURE-----\n"
+}
