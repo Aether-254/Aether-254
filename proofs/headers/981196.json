@@ -1,0 +1,6 @@
+{
+  "schema": "https://gitreceipt.dev/bitcoin-header/v0.2",
+  "height": 981196,
+  "headerHex": "0000112224da8db537afd88b6ccd2707dfd68caac187a44f4b7e000000000000000000002e464d5badb68adc41a700c1e62fd8e90fd04cccde5f8a7e3ebcf1e76a4fc84bf1b22a6b09170217d7006a54",
+  "blockHash": "000000000000000000005388b0b7aa055f1e1d7771b21cf3a78ce4e7e1020954"
+}
